@@ -29,6 +29,12 @@
   ],
   "relations": [
     {
+      "type": "child_of",
+      "kind": "biological",
+      "target": "amos_diggory",
+      "from": "hp4"
+    },
+    {
       "type": "lover",
       "target": "cho_chang",
       "from": "hp4",
