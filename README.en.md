@@ -14,8 +14,8 @@ A relationship dataset for [relationship-visualizer](https://github.com/izanmaac
 
 | Item | Value |
 |---|---|
-| Data format | `1.0` |
-| Compatible app | `1.0.0` and later |
+| Data format | `1.1` |
+| Compatible app | `1.2.0` and later |
 | Check | `node tools/dataset.mjs version` |
 
 ## License
