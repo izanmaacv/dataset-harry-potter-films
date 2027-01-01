@@ -25,6 +25,14 @@
           }
         }
       ]
+    },
+    {
+      "from": "hp7_2",
+      "status": "dead",
+      "summary": {
+        "ja": "ヴォルデモートの支配下にある魔法大臣。グリンゴッツでの盗難を報告した際に殺される。",
+        "en": "Minister for Magic under Voldemort's control, killed after reporting the Gringotts break-in."
+      }
     }
   ],
   "relations": [
