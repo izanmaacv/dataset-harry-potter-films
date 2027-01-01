@@ -2,11 +2,11 @@
 
 # dataset-harry-potter-films
 
-[relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer) 用の映画版ハリー・ポッターの人物相関データです。『賢者の石』から『死の秘宝 PART2』まで、劇場公開された全8作を公開順に収録します。原作小説と描写が異なる場合は映画を優先し、派生作品は含めません。
+[相関図ビューアー](https://github.com/izanmaacv/relationship-visualizer) 用の映画版ハリー・ポッターの人物相関データです。『賢者の石』から『死の秘宝 PART2』まで、劇場公開された全8作を公開順に収録します。原作小説と描写が異なる場合は映画を優先し、派生作品は含めません。
 
 ## 見る・使う
 
-1. [アプリ](https://relationship-visualizer.izanma-acv.workers.dev/)を開きます。
+1. [相関図ビューアー](https://relationship-visualizer.izanma-acv.workers.dev/)を開きます。
 2. 左上の作品名 → 「手元の dataset.json を開く」を選びます。
 3. このリポジトリの `dist/dataset.json` を選びます。ファイルはブラウザの外に送信されません。
 
