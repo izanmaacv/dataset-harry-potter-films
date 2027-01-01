@@ -34,7 +34,8 @@
       "role": {
         "ja": "父",
         "en": "Father"
-      }
+      },
+      "primary": true
     },
     {
       "id": "lily_potter",
@@ -42,7 +43,8 @@
       "role": {
         "ja": "母",
         "en": "Mother"
-      }
+      },
+      "primary": true
     },
     {
       "id": "ginny_weasley",

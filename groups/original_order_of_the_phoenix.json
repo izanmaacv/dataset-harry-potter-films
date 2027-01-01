@@ -22,17 +22,14 @@
     {
       "id": "albus_dumbledore",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "創設者",
         "en": "Founder"
-      },
-      "primary": true
+      }
     },
     {
       "id": "sirius_black",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
@@ -41,42 +38,34 @@
     {
       "id": "james_potter",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      },
-      "primary": true
+      }
     },
     {
       "id": "lily_potter",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      },
-      "primary": true
+      }
     },
     {
       "id": "frank_longbottom",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      },
-      "primary": true
+      }
     },
     {
       "id": "alice_longbottom",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      },
-      "primary": true
+      }
     }
   ],
   "relations": []

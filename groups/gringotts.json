@@ -22,7 +22,7 @@
     {
       "id": "griphook",
       "from": "hp1",
-      "to": "hp1",
+      "to": "hp6",
       "role": {
         "ja": "銀行員",
         "en": "Bank employee"

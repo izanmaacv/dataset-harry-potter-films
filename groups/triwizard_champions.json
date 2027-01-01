@@ -26,38 +26,34 @@
     {
       "id": "harry_potter",
       "from": "hp4",
-      "to": "hp4",
       "role": {
-        "ja": "代表選手",
-        "en": "Champion"
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
       }
     },
     {
       "id": "cedric_diggory",
       "from": "hp4",
-      "to": "hp4",
       "role": {
-        "ja": "代表選手",
-        "en": "Champion"
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
       }
     },
     {
       "id": "fleur_delacour",
       "from": "hp4",
-      "to": "hp4",
       "role": {
-        "ja": "代表選手",
-        "en": "Champion"
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
       },
       "primary": true
     },
     {
       "id": "viktor_krum",
       "from": "hp4",
-      "to": "hp4",
       "role": {
-        "ja": "代表選手",
-        "en": "Champion"
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
       }
     }
   ],

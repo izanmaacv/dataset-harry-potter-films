@@ -34,34 +34,30 @@
     {
       "id": "rubeus_hagrid",
       "from": "hp2",
-      "to": "hp2",
       "role": {
-        "ja": "被拘禁者",
-        "en": "Detainee"
+        "ja": "元囚人",
+        "en": "Former prisoner"
       }
     },
     {
       "id": "sirius_black",
       "from": "hp3",
-      "to": "hp3",
       "role": {
-        "ja": "脱獄者",
-        "en": "Escapee"
+        "ja": "元囚人",
+        "en": "Former prisoner"
       }
     },
     {
       "id": "bellatrix_lestrange",
       "from": "hp5",
-      "to": "hp5",
       "role": {
-        "ja": "脱獄者",
-        "en": "Escapee"
+        "ja": "元囚人",
+        "en": "Former prisoner"
       }
     },
     {
       "id": "igor_karkaroff",
       "from": "hp4",
-      "to": "hp4",
       "role": {
         "ja": "元囚人",
         "en": "Former prisoner"

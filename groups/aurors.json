@@ -30,22 +30,19 @@
       "role": {
         "ja": "元闇祓い",
         "en": "Former Auror"
-      },
-      "to": "hp4"
+      }
     },
     {
       "id": "frank_longbottom",
       "from": "hp4",
-      "to": "hp4",
       "role": {
-        "ja": "闇祓い",
-        "en": "Auror"
+        "ja": "かつて闇祓いを務めた",
+        "en": "Served as an Auror"
       }
     },
     {
       "id": "kingsley_shacklebolt",
       "from": "hp5",
-      "to": "hp7_1",
       "role": {
         "ja": "闇祓い",
         "en": "Auror"
@@ -54,7 +51,7 @@
     {
       "id": "nymphadora_tonks",
       "from": "hp5",
-      "to": "hp7_1",
+      "to": "hp7_2",
       "role": {
         "ja": "闇祓い",
         "en": "Auror"

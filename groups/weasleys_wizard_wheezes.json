@@ -22,7 +22,7 @@
     {
       "id": "fred_weasley",
       "from": "hp6",
-      "to": "hp6",
+      "to": "hp7_2",
       "role": {
         "ja": "店主",
         "en": "Shopkeeper"
@@ -31,7 +31,6 @@
     {
       "id": "george_weasley",
       "from": "hp6",
-      "to": "hp6",
       "role": {
         "ja": "店主",
         "en": "Shopkeeper"

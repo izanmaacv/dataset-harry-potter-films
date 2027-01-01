@@ -27,7 +27,6 @@
     {
       "id": "horace_slughorn",
       "from": "hp6",
-      "to": "hp6",
       "role": {
         "ja": "主催者",
         "en": "Host"
@@ -36,37 +35,33 @@
     {
       "id": "harry_potter",
       "from": "hp6",
-      "to": "hp6",
       "role": {
-        "ja": "招待客",
-        "en": "Guest"
+        "ja": "招待客（第6作）",
+        "en": "Guest (Film 6)"
       }
     },
     {
       "id": "hermione_granger",
       "from": "hp6",
-      "to": "hp6",
       "role": {
-        "ja": "招待客",
-        "en": "Guest"
+        "ja": "招待客（第6作）",
+        "en": "Guest (Film 6)"
       }
     },
     {
       "id": "ginny_weasley",
       "from": "hp6",
-      "to": "hp6",
       "role": {
-        "ja": "招待客",
-        "en": "Guest"
+        "ja": "招待客（第6作）",
+        "en": "Guest (Film 6)"
       }
     },
     {
       "id": "cormac_mclaggen",
       "from": "hp6",
-      "to": "hp6",
       "role": {
-        "ja": "招待客",
-        "en": "Guest"
+        "ja": "招待客（第6作）",
+        "en": "Guest (Film 6)"
       }
     }
   ],

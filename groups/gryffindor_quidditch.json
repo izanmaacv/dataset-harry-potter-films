@@ -59,25 +59,14 @@
     {
       "id": "angelina_johnson",
       "from": "hp1",
-      "to": "hp3",
       "role": {
-        "ja": "チェイサー",
-        "en": "Chaser"
+        "ja": "チェイサーとして出場",
+        "en": "Played as Chaser"
       }
     },
     {
       "id": "katie_bell",
       "from": "hp1",
-      "to": "hp2",
-      "role": {
-        "ja": "チェイサー",
-        "en": "Chaser"
-      }
-    },
-    {
-      "id": "katie_bell",
-      "from": "hp6",
-      "to": "hp6",
       "role": {
         "ja": "チェイサー",
         "en": "Chaser"
@@ -86,26 +75,23 @@
     {
       "id": "ron_weasley",
       "from": "hp6",
-      "to": "hp6",
       "role": {
-        "ja": "キーパー",
-        "en": "Keeper"
+        "ja": "キーパー（第6作）",
+        "en": "Keeper (Film 6)"
       }
     },
     {
       "id": "ginny_weasley",
       "from": "hp6",
-      "to": "hp6",
       "role": {
-        "ja": "チェイサー",
-        "en": "Chaser"
+        "ja": "チェイサー（第6作）",
+        "en": "Chaser (Film 6)"
       },
       "primary": true
     },
     {
       "id": "james_potter",
       "from": "hp1",
-      "to": "hp1",
       "role": {
         "ja": "元シーカー",
         "en": "Former Seeker"

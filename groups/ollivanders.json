@@ -22,7 +22,6 @@
     {
       "id": "garrick_ollivander",
       "from": "hp1",
-      "to": "hp1",
       "role": {
         "ja": "杖職人",
         "en": "Wandmaker"

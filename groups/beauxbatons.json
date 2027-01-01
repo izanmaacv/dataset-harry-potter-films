@@ -30,10 +30,18 @@
     {
       "id": "fleur_delacour",
       "from": "hp4",
-      "to": "hp4",
+      "to": "hp6",
       "role": {
         "ja": "生徒",
         "en": "Student"
+      }
+    },
+    {
+      "id": "fleur_delacour",
+      "from": "hp7_1",
+      "role": {
+        "ja": "卒業生",
+        "en": "Alumna"
       }
     }
   ],

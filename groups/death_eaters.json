@@ -47,7 +47,6 @@
     {
       "id": "peter_pettigrew",
       "from": "hp4",
-      "to": "hp7_1",
       "role": {
         "ja": "メンバー",
         "en": "Member"
@@ -104,7 +103,6 @@
     {
       "id": "igor_karkaroff",
       "from": "hp4",
-      "to": "hp4",
       "role": {
         "ja": "元メンバー",
         "en": "Former Death Eater"

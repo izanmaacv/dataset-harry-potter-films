@@ -25,7 +25,8 @@
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "aberforth_dumbledore",

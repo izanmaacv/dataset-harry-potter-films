@@ -59,7 +59,8 @@
       "role": {
         "ja": "森番・魔法生物飼育学",
         "en": "Groundskeeper and Care of Magical Creatures"
-      }
+      },
+      "primary": true
     },
     {
       "id": "severus_snape",
@@ -175,7 +176,6 @@
     {
       "id": "rolanda_hooch",
       "from": "hp1",
-      "to": "hp1",
       "role": {
         "ja": "飛行訓練の先生",
         "en": "Flying instructor"

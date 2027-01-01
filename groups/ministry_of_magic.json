@@ -41,7 +41,6 @@
     {
       "id": "percy_weasley",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "職員",
         "en": "Employee"
@@ -50,7 +49,6 @@
     {
       "id": "dolores_umbridge",
       "from": "hp5",
-      "to": "hp7_1",
       "role": {
         "ja": "官僚",
         "en": "Official"
@@ -60,7 +58,6 @@
     {
       "id": "kingsley_shacklebolt",
       "from": "hp5",
-      "to": "hp7_1",
       "role": {
         "ja": "闇祓い",
         "en": "Auror"
@@ -70,7 +67,7 @@
     {
       "id": "nymphadora_tonks",
       "from": "hp5",
-      "to": "hp7_1",
+      "to": "hp7_2",
       "role": {
         "ja": "闇祓い",
         "en": "Auror"
@@ -89,7 +86,6 @@
     {
       "id": "amos_diggory",
       "from": "hp4",
-      "to": "hp4",
       "role": {
         "ja": "職員",
         "en": "Employee"

@@ -22,7 +22,6 @@
     {
       "id": "igor_karkaroff",
       "from": "hp4",
-      "to": "hp4",
       "role": {
         "ja": "校長",
         "en": "Headmaster"
@@ -32,10 +31,9 @@
     {
       "id": "viktor_krum",
       "from": "hp4",
-      "to": "hp4",
       "role": {
-        "ja": "生徒",
-        "en": "Student"
+        "ja": "第4作で在籍",
+        "en": "Attended Durmstrang in Film 4"
       },
       "primary": true
     }

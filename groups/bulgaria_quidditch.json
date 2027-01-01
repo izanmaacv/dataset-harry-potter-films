@@ -22,10 +22,9 @@
     {
       "id": "viktor_krum",
       "from": "hp4",
-      "to": "hp4",
       "role": {
-        "ja": "選手",
-        "en": "Player"
+        "ja": "ワールドカップ代表選手（第4作）",
+        "en": "World Cup player (Film 4)"
       }
     }
   ],

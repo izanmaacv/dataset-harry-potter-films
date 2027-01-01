@@ -31,7 +31,6 @@
     {
       "id": "fenrir_greyback",
       "from": "hp7_1",
-      "to": "hp7_1",
       "role": {
         "ja": "人さらい",
         "en": "Snatcher"

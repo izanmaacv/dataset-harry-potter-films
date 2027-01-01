@@ -22,7 +22,6 @@
     {
       "id": "rita_skeeter",
       "from": "hp4",
-      "to": "hp4",
       "role": {
         "ja": "記者",
         "en": "Reporter"

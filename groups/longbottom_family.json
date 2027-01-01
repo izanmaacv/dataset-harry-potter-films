@@ -34,7 +34,8 @@
       "role": {
         "ja": "父",
         "en": "Father"
-      }
+      },
+      "primary": true
     },
     {
       "id": "alice_longbottom",
@@ -42,7 +43,8 @@
       "role": {
         "ja": "母",
         "en": "Mother"
-      }
+      },
+      "primary": true
     }
   ],
   "relations": []

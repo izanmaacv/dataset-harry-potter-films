@@ -135,7 +135,6 @@
     {
       "id": "vincent_crabbe",
       "from": "hp1",
-      "to": "hp6",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -162,7 +161,6 @@
     {
       "id": "marcus_flint",
       "from": "hp1",
-      "to": "hp2",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -171,7 +169,6 @@
     {
       "id": "oliver_wood",
       "from": "hp1",
-      "to": "hp3",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -207,7 +204,6 @@
     {
       "id": "parvati_patil",
       "from": "hp3",
-      "to": "hp6",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -225,7 +221,6 @@
     {
       "id": "lee_jordan",
       "from": "hp1",
-      "to": "hp2",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -234,7 +229,6 @@
     {
       "id": "angelina_johnson",
       "from": "hp1",
-      "to": "hp4",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -252,7 +246,6 @@
     {
       "id": "cormac_mclaggen",
       "from": "hp6",
-      "to": "hp6",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -261,7 +254,6 @@
     {
       "id": "susan_bones",
       "from": "hp1",
-      "to": "hp2",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -270,7 +262,6 @@
     {
       "id": "justin_finch_fletchley",
       "from": "hp2",
-      "to": "hp2",
       "role": {
         "ja": "生徒",
         "en": "Student"
@@ -279,7 +270,6 @@
     {
       "id": "colin_creevey",
       "from": "hp2",
-      "to": "hp2",
       "role": {
         "ja": "生徒",
         "en": "Student"
