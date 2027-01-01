@@ -1,0 +1,38 @@
+{
+  "id": "cedric_diggory",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "セドリック・ディゴリー",
+        "en": "Cedric Diggory"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "ハッフルパフ生で、対抗試合のホグワーツ代表。ハリーとともに優勝杯を取り、墓地で殺される。",
+        "en": "A Hufflepuff champion who takes the Cup with Harry and is killed in the graveyard."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Cedric_Diggory",
+            "en": "https://harrypotter.fandom.com/wiki/Cedric_Diggory"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "lover",
+      "target": "cho_chang",
+      "from": "hp4",
+      "to": "hp4"
+    }
+  ]
+}

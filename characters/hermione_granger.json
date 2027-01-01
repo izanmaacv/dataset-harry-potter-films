@@ -1,0 +1,66 @@
+{
+  "id": "hermione_granger",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ハーマイオニー・グレンジャー",
+        "en": "Hermione Granger"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "勉強熱心な新入生。トロール騒ぎをきっかけにハリーとロンと親しくなる。",
+        "en": "A diligent first-year who befriends Harry and Ron after the encounter with a troll."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Hermione_Granger",
+            "en": "https://harrypotter.fandom.com/wiki/Hermione_Granger"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp2",
+      "summary": {
+        "ja": "怪物の正体に迫るが石にされ、残した手がかりがハリーたちを導く。",
+        "en": "Works out what the creature is before being petrified; her clue guides Harry and Ron."
+      }
+    },
+    {
+      "from": "hp4",
+      "summary": {
+        "ja": "対抗試合の年のダンスパーティーにビクトールと出席する。",
+        "en": "Attends the Yule Ball with Viktor during the Triwizard Tournament."
+      }
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ハリーが仲間に防衛術を教える秘密の練習会を、ロンとともに立ち上げる。",
+        "en": "Helps Ron and Harry organise secret Defence lessons for their fellow students."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "両親を守るため、両親から自分に関する記憶を消し、ハリーたちと分霊箱を探す。",
+        "en": "Erases her parents' memories of her to protect them, then joins the Horcrux hunt."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "分霊箱の一つを壊し、ロンとキスを交わす。後日、ふたりで子どもを見送る。",
+        "en": "Destroys a Horcrux and kisses Ron; years later they see their children off."
+      }
+    }
+  ],
+  "relations": []
+}

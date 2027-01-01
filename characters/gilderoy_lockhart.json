@@ -1,0 +1,31 @@
+{
+  "id": "gilderoy_lockhart",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "ギルデロイ・ロックハート",
+        "en": "Gilderoy Lockhart"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "防衛術の新任教師。他人の手柄を自分のものにしており、呪文が跳ね返って記憶を失う。",
+        "en": "The new Defence teacher takes credit for others' exploits and loses his memory when his spell backfires."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart",
+            "en": "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

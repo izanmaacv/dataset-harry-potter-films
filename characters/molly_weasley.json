@@ -1,0 +1,57 @@
+{
+  "id": "molly_weasley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "モリー・ウィーズリー",
+        "en": "Molly Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ロンたちの母。駅でハリーにホームへの入り方を教える。",
+        "en": "Ron's mother shows Harry how to reach the platform at King's Cross."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Molly_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/Molly_Weasley"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "不死鳥の騎士団に協力し、ハリーを本部に迎える。",
+        "en": "Works with the Order and welcomes Harry to its headquarters."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ジニーを守るためベラトリックスと戦い、倒す。",
+        "en": "Defends Ginny and kills Bellatrix in a duel."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "spouse",
+      "target": "arthur_weasley",
+      "from": "hp2"
+    },
+    {
+      "type": "hostile",
+      "target": "bellatrix_lestrange",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
+}

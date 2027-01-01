@@ -1,0 +1,72 @@
+{
+  "id": "ginny_weasley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ジニー・ウィーズリー",
+        "en": "Ginny Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ロンの妹。キングズ・クロス駅で家族を見送る。",
+        "en": "Ron's younger sister sees her family off at King's Cross."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Ginny_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/Ginny_Weasley"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp2",
+      "summary": {
+        "ja": "ホグワーツに入学。日記に操られて秘密の部屋を開き、ハリーに救われる。",
+        "en": "Starts Hogwarts, is controlled by the diary, and is rescued from the Chamber by Harry."
+      }
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ダンブルドア軍団に加わり、魔法省の戦いに参加する。",
+        "en": "Joins Dumbledore's Army and fights at the Ministry."
+      }
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "必要の部屋でハリーとキスを交わす。",
+        "en": "Shares a kiss with Harry in the Room of Requirement."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツで戦う。後日、ハリーと子どもを見送る。",
+        "en": "Fights at Hogwarts; years later she and Harry see their children off."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "molly_weasley",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "arthur_weasley",
+      "from": "hp2",
+      "kind": "biological"
+    }
+  ]
+}

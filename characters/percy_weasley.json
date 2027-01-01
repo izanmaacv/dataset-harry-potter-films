@@ -1,0 +1,58 @@
+{
+  "id": "percy_weasley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "パーシー・ウィーズリー",
+        "en": "Percy Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ロンの兄で、グリフィンドールの監督生。",
+        "en": "Ron's older brother is a Gryffindor prefect."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Percy_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/Percy_Weasley"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "魔法省側に立ち、ファッジがダンブルドアを拘束しようとする場に立ち会う。",
+        "en": "Stands with the Ministry when Fudge attempts to arrest Dumbledore."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツの戦いの後、家族のもとでフレッドの死を悼む。",
+        "en": "Mourns Fred alongside his family after the Battle of Hogwarts."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "molly_weasley",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "arthur_weasley",
+      "from": "hp2",
+      "kind": "biological"
+    }
+  ]
+}

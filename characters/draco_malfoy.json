@@ -1,0 +1,65 @@
+{
+  "id": "draco_malfoy",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ドラコ・マルフォイ",
+        "en": "Draco Malfoy"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "スリザリンの新入生。ハリーとは入学早々に対立する。",
+        "en": "A first-year Slytherin who clashes with Harry as soon as they start school."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Draco_Malfoy",
+            "en": "https://harrypotter.fandom.com/wiki/Draco_Malfoy"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "ヴォルデモートの命令を受け、姿をくらますキャビネットで死喰い人を学校へ入れる。",
+        "en": "On Voldemort's orders, uses a Vanishing Cabinet to let Death Eaters into Hogwarts."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "必要の部屋の火事でハリーに救われ、戦いのさなかに両親と去る。",
+        "en": "Harry saves him from the fire in the Room of Requirement; Draco leaves the battle with his parents."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "lucius_malfoy",
+      "from": "hp2",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "narcissa_malfoy",
+      "from": "hp6",
+      "kind": "biological"
+    },
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp6",
+      "to": "hp7_1",
+      "end_reveal_at": "hp7_2"
+    }
+  ]
+}

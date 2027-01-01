@@ -1,0 +1,96 @@
+{
+  "id": "gryffindor",
+  "category": "house",
+  "appear_at": "hp1",
+  "color": "#ae242e",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "グリフィンドール",
+        "en": "Gryffindor"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツの四つの寮の一つ。ハリー、ロン、ハーマイオニーが入る。",
+        "en": "One of the four Hogwarts houses. Harry, Ron, and Hermione are sorted into it."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "harry_potter",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "ron_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "hermione_granger",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "neville_longbottom",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "fred_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "george_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "ginny_weasley",
+      "from": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "percy_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "監督生",
+        "en": "Prefect"
+      }
+    },
+    {
+      "id": "minerva_mcgonagall",
+      "from": "hp1",
+      "role": {
+        "ja": "寮監",
+        "en": "Head of House"
+      }
+    }
+  ],
+  "relations": []
+}

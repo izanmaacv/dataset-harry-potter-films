@@ -1,0 +1,38 @@
+{
+  "id": "rubeus_hagrid",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ルビウス・ハグリッド",
+        "en": "Rubeus Hagrid"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ホグワーツの森番。ハリーに魔法使いであることを伝える。",
+        "en": "The Hogwarts groundskeeper tells Harry that he is a wizard."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Rubeus_Hagrid",
+            "en": "https://harrypotter.fandom.com/wiki/Rubeus_Hagrid"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp3",
+      "summary": {
+        "ja": "魔法生物飼育学を教え始め、バックビークを生徒たちに紹介する。",
+        "en": "Starts teaching Care of Magical Creatures and introduces the class to Buckbeak."
+      }
+    }
+  ],
+  "relations": []
+}

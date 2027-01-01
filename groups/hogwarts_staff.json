@@ -1,0 +1,151 @@
+{
+  "id": "hogwarts_staff",
+  "category": "organization",
+  "appear_at": "hp1",
+  "color": "#73569b",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ホグワーツの教職員",
+        "en": "Hogwarts Staff"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツ魔法魔術学校で働く先生や職員。",
+        "en": "Teachers and other staff at Hogwarts School of Witchcraft and Wizardry."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "albus_dumbledore",
+      "from": "hp1",
+      "to": "hp6",
+      "role": {
+        "ja": "校長",
+        "en": "Headmaster"
+      }
+    },
+    {
+      "id": "minerva_mcgonagall",
+      "from": "hp1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "変身術",
+        "en": "Transfiguration"
+      }
+    },
+    {
+      "id": "rubeus_hagrid",
+      "from": "hp1",
+      "to": "hp2",
+      "role": {
+        "ja": "森番",
+        "en": "Groundskeeper"
+      }
+    },
+    {
+      "id": "rubeus_hagrid",
+      "from": "hp3",
+      "to": "hp7_2",
+      "role": {
+        "ja": "森番・魔法生物飼育学",
+        "en": "Groundskeeper and Care of Magical Creatures"
+      }
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp1",
+      "to": "hp5",
+      "role": {
+        "ja": "魔法薬学",
+        "en": "Potions"
+      }
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "闇の魔術に対する防衛術",
+        "en": "Defence Against the Dark Arts"
+      }
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp7_1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "校長",
+        "en": "Headmaster"
+      }
+    },
+    {
+      "id": "quirinus_quirrell",
+      "from": "hp1",
+      "to": "hp1",
+      "role": {
+        "ja": "闇の魔術に対する防衛術",
+        "en": "Defence Against the Dark Arts"
+      }
+    },
+    {
+      "id": "gilderoy_lockhart",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "闇の魔術に対する防衛術",
+        "en": "Defence Against the Dark Arts"
+      }
+    },
+    {
+      "id": "remus_lupin",
+      "from": "hp3",
+      "to": "hp3",
+      "role": {
+        "ja": "闇の魔術に対する防衛術",
+        "en": "Defence Against the Dark Arts"
+      }
+    },
+    {
+      "id": "sybill_trelawney",
+      "from": "hp3",
+      "to": "hp7_2",
+      "role": {
+        "ja": "占い学",
+        "en": "Divination"
+      }
+    },
+    {
+      "id": "barty_crouch_jr",
+      "from": "hp4",
+      "to": "hp4",
+      "role": {
+        "ja": "防衛術の教師（ムーディに変装）",
+        "en": "Defence teacher (disguised as Moody)"
+      },
+      "reveal_at": "hp4"
+    },
+    {
+      "id": "dolores_umbridge",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "防衛術・高等尋問官・校長",
+        "en": "Defence teacher, High Inquisitor and Headmistress"
+      }
+    },
+    {
+      "id": "horace_slughorn",
+      "from": "hp6",
+      "to": "hp7_2",
+      "role": {
+        "ja": "魔法薬学",
+        "en": "Potions"
+      }
+    }
+  ],
+  "relations": []
+}

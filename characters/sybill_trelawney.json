@@ -1,0 +1,31 @@
+{
+  "id": "sybill_trelawney",
+  "appear_at": "hp3",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "シビル・トレローニー",
+        "en": "Sybill Trelawney"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "占い学の先生。ハリーの前で、闇の帝王のしもべが戻ると予言する。",
+        "en": "The Divination teacher makes a prediction to Harry about the return of the Dark Lord's servant."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Sybill_Trelawney",
+            "en": "https://harrypotter.fandom.com/wiki/Sybill_Trelawney"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

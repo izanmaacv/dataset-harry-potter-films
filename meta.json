@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "id": "harry-potter-films",
+  "title": {
+    "ja": "ハリー・ポッター（映画版）",
+    "en": "Harry Potter (Film Series)"
+  },
+  "default_lang": "ja",
+  "supported_langs": [
+    "ja",
+    "en"
+  ],
+  "timeline_mode": "discrete",
+  "timeline": [
+    {
+      "id": "hp1",
+      "order": 1,
+      "label": {
+        "ja": "1. 賢者の石 (2001)",
+        "en": "1. Philosopher's Stone (2001)"
+      }
+    },
+    {
+      "id": "hp2",
+      "order": 2,
+      "label": {
+        "ja": "2. 秘密の部屋 (2002)",
+        "en": "2. Chamber of Secrets (2002)"
+      }
+    },
+    {
+      "id": "hp3",
+      "order": 3,
+      "label": {
+        "ja": "3. アズカバンの囚人 (2004)",
+        "en": "3. Prisoner of Azkaban (2004)"
+      }
+    },
+    {
+      "id": "hp4",
+      "order": 4,
+      "label": {
+        "ja": "4. 炎のゴブレット (2005)",
+        "en": "4. Goblet of Fire (2005)"
+      }
+    },
+    {
+      "id": "hp5",
+      "order": 5,
+      "label": {
+        "ja": "5. 不死鳥の騎士団 (2007)",
+        "en": "5. Order of the Phoenix (2007)"
+      }
+    },
+    {
+      "id": "hp6",
+      "order": 6,
+      "label": {
+        "ja": "6. 謎のプリンス (2009)",
+        "en": "6. Half-Blood Prince (2009)"
+      }
+    },
+    {
+      "id": "hp7_1",
+      "order": 7,
+      "label": {
+        "ja": "7. 死の秘宝 PART1 (2010)",
+        "en": "7. Deathly Hallows – Part 1 (2010)"
+      }
+    },
+    {
+      "id": "hp7_2",
+      "order": 8,
+      "label": {
+        "ja": "8. 死の秘宝 PART2 (2011)",
+        "en": "8. Deathly Hallows – Part 2 (2011)"
+      }
+    }
+  ],
+  "custom_relation_types": [
+    {
+      "id": "x_godparent",
+      "label": {
+        "ja": "名付け親",
+        "en": "Godparent"
+      },
+      "category": "kinship",
+      "directed": true,
+      "upper": "target",
+      "style": {
+        "color": "#64748b",
+        "line": "dashed"
+      },
+      "strength": 5
+    },
+    {
+      "id": "x_horcrux",
+      "label": {
+        "ja": "分霊箱",
+        "en": "Horcrux"
+      },
+      "category": "other",
+      "directed": true,
+      "upper": "target",
+      "style": {
+        "color": "#7c3aed",
+        "line": "dotted"
+      },
+      "strength": 4
+    }
+  ],
+  "layout": {
+    "network": {
+      "arrangement": "boxes",
+      "direction_by": "house",
+      "lineage": [
+        "child_of"
+      ],
+      "axis": [
+        "harry_potter"
+      ]
+    },
+    "faction": {
+      "group_by": "faction"
+    }
+  }
+}

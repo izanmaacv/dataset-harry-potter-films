@@ -1,0 +1,91 @@
+{
+  "id": "lord_voldemort",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ヴォルデモート卿",
+        "en": "Lord Voldemort"
+      },
+      "status": "unknown",
+      "summary": {
+        "ja": "ハリーの両親を殺した闇の魔法使い。クィレルの体を借りて賢者の石を狙う。",
+        "en": "The dark wizard who killed Harry's parents uses Quirrell as a host to pursue the Philosopher's Stone."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "第1作の作品情報",
+            "en": "First film reference"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/home_entertainment/efaxd_xdd/",
+            "en": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp2",
+      "summary": {
+        "ja": "日記に残された少年の姿から、本名がトム・リドルだと分かる。",
+        "en": "His younger self, preserved in a diary, reveals his identity as Tom Riddle."
+      },
+      "aliases": {
+        "ja": [
+          "トム・リドル"
+        ],
+        "en": [
+          "Tom Riddle"
+        ]
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Tom_Riddle",
+            "en": "https://harrypotter.fandom.com/wiki/Tom_Riddle"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp4",
+      "summary": {
+        "ja": "ペティグリューの助けで肉体を取り戻し、死喰い人を呼び集める。",
+        "en": "Regains a body with Pettigrew's help and summons his Death Eaters."
+      },
+      "status": "alive"
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "ダンブルドアの調査で、複数の分霊箱に魂を分けたことが分かる。",
+        "en": "Dumbledore's investigation reveals that he split his soul among several Horcruxes."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "分霊箱を失い、ホグワーツでハリーとの最後の対決に敗れて死ぬ。",
+        "en": "With his Horcruxes gone, he dies in his final confrontation with Harry at Hogwarts."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "disciple_of",
+      "target": "horace_slughorn",
+      "reveal_at": "hp6",
+      "label": {
+        "ja": "かつての教え子",
+        "en": "Former pupil"
+      }
+    }
+  ]
+}

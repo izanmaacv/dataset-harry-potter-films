@@ -1,0 +1,42 @@
+{
+  "id": "horace_slughorn",
+  "appear_at": "hp6",
+  "states": [
+    {
+      "from": "hp6",
+      "name": {
+        "ja": "ホラス・スラグホーン",
+        "en": "Horace Slughorn"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "魔法薬学の先生として復帰。かつてトム・リドルに分霊箱について話したと認める。",
+        "en": "Returns to teach Potions and admits that he once spoke to Tom Riddle about Horcruxes."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Horace_Slughorn",
+            "en": "https://harrypotter.fandom.com/wiki/Horace_Slughorn"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "albus_dumbledore",
+      "from": "hp6",
+      "to": "hp6",
+      "label": {
+        "ja": "同僚",
+        "en": "Colleagues"
+      }
+    }
+  ]
+}

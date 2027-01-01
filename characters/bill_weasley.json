@@ -1,0 +1,49 @@
+{
+  "id": "bill_weasley",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "ビル・ウィーズリー",
+        "en": "Bill Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ロンの長兄。ハリーの移送に加わり、フラーと結婚する。",
+        "en": "Ron's eldest brother helps move Harry to safety and marries Fleur."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Bill_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/Bill_Weasley"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "molly_weasley",
+      "from": "hp7_1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "arthur_weasley",
+      "from": "hp7_1",
+      "kind": "biological"
+    },
+    {
+      "type": "spouse",
+      "target": "fleur_delacour",
+      "from": "hp7_1"
+    }
+  ]
+}

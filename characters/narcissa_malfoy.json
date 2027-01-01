@@ -1,0 +1,45 @@
+{
+  "id": "narcissa_malfoy",
+  "appear_at": "hp6",
+  "states": [
+    {
+      "from": "hp6",
+      "name": {
+        "ja": "ナルシッサ・マルフォイ",
+        "en": "Narcissa Malfoy"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ドラコの母。息子を守るという破れぬ誓いをスネイプに立てさせる。",
+        "en": "Draco's mother secures an Unbreakable Vow from Snape to protect her son."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Narcissa_Malfoy",
+            "en": "https://harrypotter.fandom.com/wiki/Narcissa_Malfoy"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ハリーの生存に気づくが、ヴォルデモートには死んだと告げ、ドラコを捜しに戻る。",
+        "en": "Conceals Harry's survival from Voldemort and goes back to find Draco."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "sibling",
+      "target": "bellatrix_lestrange",
+      "from": "hp6",
+      "kind": "blood"
+    }
+  ]
+}

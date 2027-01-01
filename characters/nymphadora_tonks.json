@@ -1,0 +1,46 @@
+{
+  "id": "nymphadora_tonks",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ニンファドーラ・トンクス",
+        "en": "Nymphadora Tonks"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "姿を変えられる闇祓い。不死鳥の騎士団の仲間とハリーを迎えに来る。",
+        "en": "A shape-changing Auror who helps the Order escort Harry to safety."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks",
+            "en": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ルーピンと結婚し、ハリーを移送する作戦に加わる。",
+        "en": "Is married to Lupin and helps move Harry to safety."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ルーピンとともにホグワーツの戦いで命を落とす。",
+        "en": "Dies alongside Lupin in the Battle of Hogwarts."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": []
+}

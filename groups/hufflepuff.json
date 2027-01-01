@@ -1,0 +1,32 @@
+{
+  "id": "hufflepuff",
+  "category": "house",
+  "appear_at": "hp1",
+  "color": "#a47804",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ハッフルパフ",
+        "en": "Hufflepuff"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツの四つの寮の一つ。",
+        "en": "One of the four houses at Hogwarts."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "cedric_diggory",
+      "from": "hp4",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    }
+  ],
+  "relations": []
+}

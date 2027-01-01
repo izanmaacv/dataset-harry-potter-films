@@ -1,0 +1,60 @@
+{
+  "id": "bellatrix_lestrange",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ベラトリックス・レストレンジ",
+        "en": "Bellatrix Lestrange"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アズカバンを脱獄した死喰い人。魔法省の戦いでシリウスを倒す。",
+        "en": "A Death Eater who escapes Azkaban and kills Sirius in the battle at the Ministry."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Bellatrix_Lestrange",
+            "en": "https://harrypotter.fandom.com/wiki/Bellatrix_Lestrange"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "妹ナルシッサとスネイプの破れぬ誓いに立ち会う。",
+        "en": "Witnesses the Unbreakable Vow between her sister Narcissa and Snape."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "マルフォイ邸でハーマイオニーを尋問し、脱出を助けたドビーに短剣を投げる。",
+        "en": "Interrogates Hermione and throws a knife at Dobby as he helps the prisoners escape."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツでジニーに襲いかかり、モリーとの決闘で命を落とす。",
+        "en": "Attacks Ginny at Hogwarts and dies in a duel with Molly."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp5",
+      "to": "hp7_2"
+    }
+  ]
+}

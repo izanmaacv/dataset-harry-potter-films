@@ -1,0 +1,48 @@
+{
+  "id": "slytherin",
+  "category": "house",
+  "appear_at": "hp1",
+  "color": "#22684c",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "スリザリン",
+        "en": "Slytherin"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツの寮。組分け帽子はドラコをこの寮に選ぶ。",
+        "en": "The Hogwarts house into which the Sorting Hat places Draco."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "draco_malfoy",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp1",
+      "role": {
+        "ja": "寮監",
+        "en": "Head of House"
+      }
+    },
+    {
+      "id": "lord_voldemort",
+      "role": {
+        "ja": "卒業生",
+        "en": "Former student"
+      },
+      "reveal_at": "hp2"
+    }
+  ],
+  "relations": []
+}

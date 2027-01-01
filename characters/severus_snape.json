@@ -1,0 +1,123 @@
+{
+  "id": "severus_snape",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "セブルス・スネイプ",
+        "en": "Severus Snape"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ホグワーツの魔法薬学の先生。クィレルの企てを阻もうとする。",
+        "en": "The Hogwarts Potions Master tries to thwart Quirrell's plans."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Severus_Snape",
+            "en": "https://harrypotter.fandom.com/wiki/Severus_Snape"
+          }
+        }
+      ],
+      "title": {
+        "ja": "魔法薬学の先生",
+        "en": "Potions Master"
+      }
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ハリーに閉心術を教える。",
+        "en": "Gives Harry Occlumency lessons."
+      }
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "防衛術の先生。ダンブルドアを殺し、自分が半純血のプリンスだと明かす。",
+        "en": "Teaches Defence. After killing Dumbledore, he reveals that he is the Half-Blood Prince."
+      },
+      "aliases": {
+        "ja": [
+          "半純血のプリンス"
+        ],
+        "en": [
+          "Half-Blood Prince"
+        ]
+      },
+      "title": {
+        "ja": "闇の魔術に対する防衛術の先生",
+        "en": "Defence Against the Dark Arts professor"
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ホグワーツの校長に就任し、マルフォイ邸でヴォルデモートの会合に出る。",
+        "en": "Becomes headmaster of Hogwarts and attends Voldemort's meeting at Malfoy Manor."
+      },
+      "title": {
+        "ja": "校長",
+        "en": "Headmaster"
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "死の間際に記憶を託す。リリーへの愛と、ダンブルドアとの約束が明らかになる。",
+        "en": "Entrusts Harry with his memories as he dies, revealing his love for Lily and his pact with Dumbledore."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "loves",
+      "target": "lily_potter",
+      "to": "hp7_2",
+      "reveal_at": "hp7_2"
+    },
+    {
+      "type": "ally",
+      "target": "narcissa_malfoy",
+      "from": "hp6",
+      "to": "hp6",
+      "label": {
+        "ja": "破れぬ誓い",
+        "en": "Unbreakable Vow"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "minerva_mcgonagall",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    },
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp6",
+      "believed_until": "hp7_2",
+      "label": {
+        "ja": "ヴォルデモート側と見られる",
+        "en": "Appears to serve Voldemort"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "albus_dumbledore",
+      "from": "hp7_2",
+      "reveal_at": "hp7_2",
+      "label": {
+        "ja": "生前に交わした密約",
+        "en": "Secret pact made before Dumbledore's death"
+      }
+    }
+  ]
+}

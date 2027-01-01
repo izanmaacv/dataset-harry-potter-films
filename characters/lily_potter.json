@@ -1,0 +1,52 @@
+{
+  "id": "lily_potter",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "リリー・ポッター",
+        "en": "Lily Potter"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "ハリーの母。幼い息子を守ってヴォルデモートに殺された。",
+        "en": "Harry's mother was killed by Voldemort while protecting her infant son."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Lily_J._Potter",
+            "en": "https://harrypotter.fandom.com/wiki/Lily_J._Potter"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp3",
+      "summary": {
+        "ja": "一家を裏切ったのはシリウスではなくペティグリューだったと分かる。",
+        "en": "It emerges that Pettigrew, not Sirius, betrayed her family."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "スネイプの記憶に、幼い頃の友情と息子を守った夜が映る。",
+        "en": "Snape's memories show their childhood friendship and the night she protected her son."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "sibling",
+      "target": "petunia_dursley",
+      "from": "hp1",
+      "kind": "blood"
+    }
+  ]
+}

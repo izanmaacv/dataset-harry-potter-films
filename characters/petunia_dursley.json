@@ -1,0 +1,31 @@
+{
+  "id": "petunia_dursley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ペチュニア・ダーズリー",
+        "en": "Petunia Dursley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "リリーの姉。夫のバーノンとともに甥のハリーを引き取る。",
+        "en": "Lily's older sister takes in her nephew Harry with her husband, Vernon."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Petunia_Dursley",
+            "en": "https://harrypotter.fandom.com/wiki/Petunia_Dursley"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

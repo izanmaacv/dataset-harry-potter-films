@@ -1,0 +1,64 @@
+{
+  "id": "remus_lupin",
+  "appear_at": "hp3",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "リーマス・ルーピン",
+        "en": "Remus Lupin"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "防衛術を教え、ハリーに守護霊の呪文を伝授する。人狼であることが明らかになり、学校を去る。",
+        "en": "Teaches Defence and helps Harry learn the Patronus Charm. He leaves Hogwarts after being exposed as a werewolf."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Remus_Lupin",
+            "en": "https://harrypotter.fandom.com/wiki/Remus_Lupin"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "不死鳥の騎士団に加わり、魔法省の戦いでハリーたちを助ける。",
+        "en": "Works with the Order and helps Harry and his friends at the Ministry."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "トンクスと結婚し、ハリーを移送する作戦に加わる。",
+        "en": "Is married to Tonks and helps move Harry to safety."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "トンクスとともにホグワーツの戦いで命を落とす。",
+        "en": "Dies alongside Tonks in the Battle of Hogwarts."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "james_potter",
+      "reveal_at": "hp3"
+    },
+    {
+      "type": "spouse",
+      "target": "nymphadora_tonks",
+      "from": "hp7_1"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "neville_longbottom",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ネビル・ロングボトム",
+        "en": "Neville Longbottom"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "グリフィンドールの新入生。友人が規則を破ろうとすると、勇気を出して止めに入る。",
+        "en": "A first-year Gryffindor who summons the courage to stand up to his own friends."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Neville_Longbottom",
+            "en": "https://harrypotter.fandom.com/wiki/Neville_Longbottom"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ダンブルドア軍団に加わり、魔法省の戦いに参加する。",
+        "en": "Joins Dumbledore's Army and fights at the Ministry."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツで抵抗を続け、グリフィンドールの剣でナギニを倒す。",
+        "en": "Keeps up the resistance at Hogwarts and kills Nagini with the Sword of Gryffindor."
+      }
+    }
+  ],
+  "relations": []
+}

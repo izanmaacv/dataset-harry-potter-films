@@ -1,0 +1,48 @@
+{
+  "id": "black_family",
+  "category": "other",
+  "appear_at": "hp3",
+  "color": "#545769",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "ブラック家",
+        "en": "Black Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "シリウス・ブラックの生家。",
+        "en": "The family Sirius Black was born into."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "sirius_black",
+      "from": "hp3",
+      "role": {
+        "ja": "家族",
+        "en": "Family member"
+      }
+    },
+    {
+      "id": "bellatrix_lestrange",
+      "role": {
+        "ja": "シリウスの従姉",
+        "en": "Sirius's cousin"
+      },
+      "reveal_at": "hp5"
+    },
+    {
+      "id": "narcissa_malfoy",
+      "role": {
+        "ja": "ベラトリックスの妹",
+        "en": "Bellatrix's sister"
+      },
+      "reveal_at": "hp6"
+    }
+  ],
+  "relations": []
+}

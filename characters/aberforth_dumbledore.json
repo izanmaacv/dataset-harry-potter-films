@@ -1,0 +1,67 @@
+{
+  "id": "aberforth_dumbledore",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ホッグズ・ヘッドの店主",
+        "en": "Hog's Head Barman"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ホグズミードのパブ、ホッグズ・ヘッドの店主。",
+        "en": "The barman at the Hog's Head pub in Hogsmeade."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Hog%27s_Head_Inn",
+            "en": "https://harrypotter.fandom.com/wiki/Hog%27s_Head_Inn"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "アルバスの弟。ドビーを救出に向かわせたと明かし、ハリーたちを学校に導く。",
+        "en": "Albus's brother sent Dobby to rescue Harry and his friends and shows them a way into Hogwarts."
+      },
+      "name": {
+        "ja": "アバーフォース・ダンブルドア",
+        "en": "Aberforth Dumbledore"
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Aberforth_Dumbledore",
+            "en": "https://harrypotter.fandom.com/wiki/Aberforth_Dumbledore"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    },
+    {
+      "type": "sibling",
+      "target": "albus_dumbledore",
+      "from": "hp7_2",
+      "kind": "blood"
+    }
+  ]
+}

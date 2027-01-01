@@ -1,0 +1,70 @@
+{
+  "id": "albus_dumbledore",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "アルバス・ダンブルドア",
+        "en": "Albus Dumbledore"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ホグワーツの校長。幼いハリーをダーズリー家に預ける。",
+        "en": "The headmaster of Hogwarts arranges for the Dursleys to raise Harry."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore",
+            "en": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore"
+          }
+        }
+      ],
+      "title": {
+        "ja": "校長",
+        "en": "Headmaster"
+      }
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "不死鳥の騎士団を率い、魔法省でヴォルデモートと対決する。",
+        "en": "Leads the Order of the Phoenix and confronts Voldemort at the Ministry."
+      }
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "ハリーと分霊箱を追う。ホグワーツに戻った後、スネイプに殺される。",
+        "en": "Investigates Horcruxes with Harry and is killed by Snape after returning to Hogwarts."
+      },
+      "status": "dead"
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "スネイプの記憶から、彼に自分を殺すよう頼んでいたことが分かる。",
+        "en": "Snape's memories reveal that Dumbledore asked Snape to kill him."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "lord_voldemort",
+      "from": "hp5",
+      "to": "hp6"
+    },
+    {
+      "type": "hostile",
+      "target": "dolores_umbridge",
+      "from": "hp5",
+      "to": "hp5"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "dobby",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "ドビー",
+        "en": "Dobby"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "マルフォイ家の屋敷しもべ妖精。ハリーの機転で自由を得る。",
+        "en": "A house-elf of the Malfoys who gains his freedom through Harry's quick thinking."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Dobby",
+            "en": "https://harrypotter.fandom.com/wiki/Dobby"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "マルフォイ邸の捕虜を救い出すが、ベラトリックスが投げた短剣で命を落とす。",
+        "en": "Rescues the prisoners at Malfoy Manor but is killed by Bellatrix's thrown knife."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "lucius_malfoy",
+      "from": "hp2",
+      "to": "hp2",
+      "label": {
+        "ja": "マルフォイ家に仕える（解放前）",
+        "en": "Serves the Malfoys (before being freed)"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp2",
+      "to": "hp7_1"
+    }
+  ]
+}

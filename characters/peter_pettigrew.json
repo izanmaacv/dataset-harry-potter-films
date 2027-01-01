@@ -1,0 +1,75 @@
+{
+  "id": "peter_pettigrew",
+  "appear_at": "hp3",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "ピーター・ペティグリュー",
+        "en": "Peter Pettigrew"
+      },
+      "status": "alive",
+      "aliases": {
+        "ja": ["スキャバーズ"],
+        "en": ["Scabbers"]
+      },
+      "summary": {
+        "ja": "ロンのネズミ、スキャバーズの正体。ジェームズとリリーを裏切った。",
+        "en": "The wizard disguised as Ron's rat, Scabbers, betrayed James and Lily."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Peter_Pettigrew",
+            "en": "https://harrypotter.fandom.com/wiki/Peter_Pettigrew"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp4",
+      "summary": {
+        "ja": "ヴォルデモートに仕え、墓地でセドリックを殺し、主人の肉体を復活させる。",
+        "en": "Serves Voldemort, kills Cedric in the graveyard, and restores his master's body."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "マルフォイ邸でドビーに気絶させられる。その後の生死は描かれない。",
+        "en": "Dobby stuns him at Malfoy Manor. The films do not show what happens to him afterward."
+      },
+      "status": "unknown"
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp3",
+      "to": "hp7_1"
+    },
+    {
+      "type": "hostile",
+      "target": "james_potter",
+      "reveal_at": "hp3",
+      "label": {
+        "ja": "裏切り",
+        "en": "Betrayal"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "lily_potter",
+      "reveal_at": "hp3",
+      "label": {
+        "ja": "裏切り",
+        "en": "Betrayal"
+      }
+    }
+  ]
+}

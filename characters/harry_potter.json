@@ -1,0 +1,175 @@
+{
+  "id": "harry_potter",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ハリー・ポッター",
+        "en": "Harry Potter"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダーズリー家で育ち、ホグワーツでロンとハーマイオニーに出会う。",
+        "en": "Raised by the Dursleys, he meets Ron and Hermione on his way into life at Hogwarts."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Harry_Potter",
+            "en": "https://harrypotter.fandom.com/wiki/Harry_Potter"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp3",
+      "summary": {
+        "ja": "シリウスが名付け親だと知り、両親を裏切ったペティグリューの正体を知る。",
+        "en": "Learns that Sirius is his godfather and that Pettigrew betrayed his parents."
+      }
+    },
+    {
+      "from": "hp4",
+      "summary": {
+        "ja": "対抗試合でセドリックを失い、ヴォルデモートの復活を目撃する。",
+        "en": "Loses Cedric in the Triwizard Tournament and witnesses Voldemort's return."
+      }
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "仲間に防衛術を教え、魔法省での戦いで名付け親を失う。",
+        "en": "Teaches his friends defensive magic and loses his godfather in the battle at the Ministry."
+      }
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "ダンブルドアと分霊箱を追い、校長の死後も探索を続けると決める。",
+        "en": "Investigates Horcruxes with Dumbledore and resolves to continue after the headmaster's death."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ロンとハーマイオニーと分霊箱を探し、マルフォイ邸から脱出する。",
+        "en": "Hunts Horcruxes with Ron and Hermione and escapes Malfoy Manor."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "自分に宿った魂の断片を消滅させ、ヴォルデモートを倒す。後日、ジニーと子どもを見送る。",
+        "en": "Survives the destruction of the soul fragment inside him and defeats Voldemort. Years later, he and Ginny see their children off."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "james_potter",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "lily_potter",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "vernon_dursley",
+      "from": "hp1",
+      "to": "hp6",
+      "kind": "foster",
+      "end_reveal_at": "hp7_1"
+    },
+    {
+      "type": "child_of",
+      "target": "petunia_dursley",
+      "from": "hp1",
+      "to": "hp6",
+      "kind": "foster",
+      "end_reveal_at": "hp7_1"
+    },
+    {
+      "type": "friend",
+      "target": "ron_weasley",
+      "from": "hp1"
+    },
+    {
+      "type": "friend",
+      "target": "hermione_granger",
+      "from": "hp1"
+    },
+    {
+      "type": "friend",
+      "target": "rubeus_hagrid",
+      "from": "hp1"
+    },
+    {
+      "type": "hostile",
+      "target": "draco_malfoy",
+      "from": "hp1",
+      "to": "hp7_2"
+    },
+    {
+      "type": "hostile",
+      "target": "lord_voldemort",
+      "from": "hp1",
+      "to": "hp7_2"
+    },
+    {
+      "type": "disciple_of",
+      "target": "remus_lupin",
+      "from": "hp3",
+      "to": "hp3"
+    },
+    {
+      "type": "disciple_of",
+      "target": "albus_dumbledore",
+      "from": "hp6",
+      "to": "hp6"
+    },
+    {
+      "type": "x_godparent",
+      "target": "sirius_black",
+      "reveal_at": "hp3"
+    },
+    {
+      "type": "x_horcrux",
+      "target": "lord_voldemort",
+      "to": "hp7_2",
+      "reveal_at": "hp7_2"
+    },
+    {
+      "type": "ally",
+      "target": "cedric_diggory",
+      "from": "hp4",
+      "to": "hp4"
+    },
+    {
+      "type": "lover",
+      "target": "cho_chang",
+      "from": "hp5",
+      "to": "hp5"
+    },
+    {
+      "type": "lover",
+      "target": "ginny_weasley",
+      "from": "hp6",
+      "to": "hp7_1"
+    },
+    {
+      "type": "spouse",
+      "target": "ginny_weasley",
+      "from": "hp7_2"
+    }
+  ]
+}

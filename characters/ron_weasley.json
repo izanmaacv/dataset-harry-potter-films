@@ -1,0 +1,82 @@
+{
+  "id": "ron_weasley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ロン・ウィーズリー",
+        "en": "Ron Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ペットのネズミ、スキャバーズを連れてホグワーツへ向かう。列車でハリーと親しくなる。",
+        "en": "Brings his pet rat Scabbers to Hogwarts and befriends Harry on the train."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Ron_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/Ron_Weasley"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp2",
+      "summary": {
+        "ja": "ハリーを迎えに行き、妹ジニーを捜して秘密の部屋へ向かう。",
+        "en": "Rescues Harry from the Dursleys and goes looking for Ginny in the Chamber of Secrets."
+      }
+    },
+    {
+      "from": "hp4",
+      "summary": {
+        "ja": "ハリーの対抗試合出場をめぐって仲違いするが、最初の課題の後に仲直りする。",
+        "en": "Falls out with Harry over the Tournament and makes peace after the first task."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "仲間のもとへ戻り、ハリーを救ってロケットの分霊箱を壊す。",
+        "en": "Returns to his friends, saves Harry, and destroys the locket Horcrux."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツの戦いで兄を失う。ハーマイオニーとキスを交わし、後日ふたりで子どもを見送る。",
+        "en": "Loses his brother in the Battle of Hogwarts. He kisses Hermione, and years later they see their children off."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "molly_weasley",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "arthur_weasley",
+      "from": "hp2",
+      "kind": "biological"
+    },
+    {
+      "type": "friend",
+      "target": "hermione_granger",
+      "from": "hp1"
+    },
+    {
+      "type": "spouse",
+      "target": "hermione_granger",
+      "from": "hp7_2"
+    }
+  ]
+}

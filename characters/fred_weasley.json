@@ -1,0 +1,59 @@
+{
+  "id": "fred_weasley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "フレッド・ウィーズリー",
+        "en": "Fred Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ロンの兄。双子のジョージとよく行動を共にする。",
+        "en": "Ron's older brother is often alongside his twin, George."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Fred_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/Fred_Weasley"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ジョージとともにアンブリッジに反抗し、花火を打ち上げて学校を去る。",
+        "en": "With George, defies Umbridge and leaves school in a blaze of fireworks."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツの戦いで命を落とす。",
+        "en": "Dies in the Battle of Hogwarts."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "molly_weasley",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "arthur_weasley",
+      "from": "hp2",
+      "kind": "biological"
+    }
+  ]
+}

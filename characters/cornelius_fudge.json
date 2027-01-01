@@ -1,0 +1,45 @@
+{
+  "id": "cornelius_fudge",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "コーネリウス・ファッジ",
+        "en": "Cornelius Fudge"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "魔法大臣。秘密の部屋をめぐる騒ぎの中、ハグリッドをアズカバンへ送る。",
+        "en": "The Minister for Magic sends Hagrid to Azkaban during the Chamber of Secrets crisis."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Cornelius_Fudge",
+            "en": "https://harrypotter.fandom.com/wiki/Cornelius_Fudge"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ヴォルデモートの復活を否定していたが、魔法省で本人の姿を目撃する。",
+        "en": "Denies Voldemort's return until he sees him in person at the Ministry."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "rubeus_hagrid",
+      "from": "hp2",
+      "to": "hp2"
+    }
+  ]
+}

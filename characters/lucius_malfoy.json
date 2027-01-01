@@ -1,0 +1,64 @@
+{
+  "id": "lucius_malfoy",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "ルシウス・マルフォイ",
+        "en": "Lucius Malfoy"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ドラコの父。ジニーの持ち物に日記を紛れ込ませる。",
+        "en": "Draco's father slips a diary into Ginny's belongings."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Lucius_Malfoy",
+            "en": "https://harrypotter.fandom.com/wiki/Lucius_Malfoy"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp4",
+      "summary": {
+        "ja": "ヴォルデモートが復活すると、墓地に呼び戻される。",
+        "en": "Answers Voldemort's summons in the graveyard after his return."
+      }
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "死喰い人を率いて予言を奪おうとするが、魔法省での戦いで捕まる。",
+        "en": "Leads Death Eaters seeking the prophecy and is captured after the battle at the Ministry."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツの戦いから妻と息子とともに去る。",
+        "en": "Leaves the Battle of Hogwarts with his wife and son."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp4",
+      "to": "hp7_2"
+    },
+    {
+      "type": "spouse",
+      "target": "narcissa_malfoy",
+      "from": "hp6"
+    }
+  ]
+}

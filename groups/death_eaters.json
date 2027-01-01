@@ -1,0 +1,119 @@
+{
+  "id": "death_eaters",
+  "category": "faction",
+  "appear_at": "hp4",
+  "color": "#843c5e",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "死喰い人",
+        "en": "Death Eaters"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "復活したヴォルデモートのもとに集う一団。",
+        "en": "The followers who rally behind Voldemort after his return."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツを襲撃し、ヴォルデモートの敗北で退く。",
+        "en": "They attack Hogwarts and are defeated when Voldemort falls."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "lord_voldemort",
+      "from": "hp4",
+      "to": "hp7_2",
+      "role": {
+        "ja": "指導者",
+        "en": "Leader"
+      }
+    },
+    {
+      "id": "lucius_malfoy",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "reveal_at": "hp4"
+    },
+    {
+      "id": "peter_pettigrew",
+      "from": "hp4",
+      "to": "hp7_1",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "reveal_at": "hp4"
+    },
+    {
+      "id": "barty_crouch_jr",
+      "to": "hp4",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "reveal_at": "hp4"
+    },
+    {
+      "id": "bellatrix_lestrange",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "reveal_at": "hp5"
+    },
+    {
+      "id": "draco_malfoy",
+      "from": "hp6",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp7_2",
+      "to": "hp7_2",
+      "role": {
+        "ja": "二重スパイだったと判明",
+        "en": "Revealed as a double agent"
+      },
+      "reveal_at": "hp7_2"
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp6",
+      "role": {
+        "ja": "ヴォルデモート側の協力者に見える",
+        "en": "Apparently working for Voldemort"
+      },
+      "reveal_at": "hp6",
+      "believed_until": "hp7_2"
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "order_of_the_phoenix",
+      "from": "hp5",
+      "to": "hp7_2"
+    },
+    {
+      "type": "hostile",
+      "target": "dumbledores_army",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
+}

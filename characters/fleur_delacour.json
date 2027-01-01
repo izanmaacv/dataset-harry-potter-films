@@ -1,0 +1,38 @@
+{
+  "id": "fleur_delacour",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "フラー・デラクール",
+        "en": "Fleur Delacour"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ボーバトンの代表として三大魔法学校対抗試合に出場する。",
+        "en": "Represents Beauxbatons in the Triwizard Tournament."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Fleur_Delacour",
+            "en": "https://harrypotter.fandom.com/wiki/Fleur_Delacour"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ビルと結婚し、マルフォイ邸から逃れたハリーたちを迎える。",
+        "en": "Marries Bill and takes in Harry and his friends after their escape from Malfoy Manor."
+      }
+    }
+  ],
+  "relations": []
+}

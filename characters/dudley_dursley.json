@@ -1,0 +1,44 @@
+{
+  "id": "dudley_dursley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ダドリー・ダーズリー",
+        "en": "Dudley Dursley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ハリーのいとこ。同じ家に住むが、家族からの扱いは対照的だ。",
+        "en": "Harry's cousin lives in the same house but is treated very differently by his parents."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Dudley_Dursley",
+            "en": "https://harrypotter.fandom.com/wiki/Dudley_Dursley"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "vernon_dursley",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "petunia_dursley",
+      "from": "hp1",
+      "kind": "biological"
+    }
+  ]
+}

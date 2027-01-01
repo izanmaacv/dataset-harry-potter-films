@@ -1,0 +1,48 @@
+{
+  "id": "barty_crouch_jr",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "バーテミウス・クラウチ・ジュニア",
+        "en": "Barty Crouch Jr."
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ムーディに化けてホグワーツに潜入し、ハリーをヴォルデモートのもとへ送り込む。",
+        "en": "Impersonates Moody at Hogwarts and sends Harry into Voldemort's hands."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Junior",
+            "en": "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Junior"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp4",
+      "to": "hp4"
+    },
+    {
+      "type": "hostile",
+      "target": "alastor_moody",
+      "from": "hp4",
+      "to": "hp4",
+      "label": {
+        "ja": "監禁・なりすまし",
+        "en": "Imprisonment and impersonation"
+      }
+    }
+  ]
+}

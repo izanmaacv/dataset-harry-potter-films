@@ -1,0 +1,38 @@
+{
+  "id": "quirinus_quirrell",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "クィリナス・クィレル",
+        "en": "Quirinus Quirrell"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "闇の魔術に対する防衛術の先生。ヴォルデモートに協力し、石を奪おうとして命を落とす。",
+        "en": "The Defence Against the Dark Arts teacher helps Voldemort and dies trying to seize the Stone."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell",
+            "en": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp1",
+      "to": "hp1"
+    }
+  ]
+}

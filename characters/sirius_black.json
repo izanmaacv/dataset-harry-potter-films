@@ -1,0 +1,62 @@
+{
+  "id": "sirius_black",
+  "appear_at": "hp3",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "シリウス・ブラック",
+        "en": "Sirius Black"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アズカバンから脱獄したハリーの名付け親。ポッター夫妻を裏切った真犯人ではない。",
+        "en": "Harry's godfather escapes Azkaban; he was not the one who betrayed Harry's parents."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Sirius_Black",
+            "en": "https://harrypotter.fandom.com/wiki/Sirius_Black"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "不死鳥の騎士団に加わる。魔法省での戦いでベラトリックスに倒される。",
+        "en": "Fights with the Order and is killed by Bellatrix at the Ministry."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "james_potter",
+      "reveal_at": "hp3"
+    },
+    {
+      "type": "friend",
+      "target": "remus_lupin",
+      "from": "hp3"
+    },
+    {
+      "type": "hostile",
+      "target": "peter_pettigrew",
+      "from": "hp3",
+      "to": "hp3"
+    },
+    {
+      "type": "hostile",
+      "target": "bellatrix_lestrange",
+      "from": "hp5",
+      "to": "hp5"
+    }
+  ]
+}

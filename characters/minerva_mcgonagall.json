@@ -1,0 +1,45 @@
+{
+  "id": "minerva_mcgonagall",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ミネルバ・マクゴナガル",
+        "en": "Minerva McGonagall"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "変身術の先生で、グリフィンドールの寮監。",
+        "en": "The Transfiguration professor and head of Gryffindor."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall",
+            "en": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "スネイプを追い払い、先生たちと生徒を率いてホグワーツを守る。",
+        "en": "Drives out Snape and rallies teachers and students to defend Hogwarts."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "albus_dumbledore",
+      "from": "hp1",
+      "to": "hp6"
+    }
+  ]
+}

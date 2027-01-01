@@ -1,0 +1,105 @@
+{
+  "id": "weasley_family",
+  "category": "other",
+  "appear_at": "hp1",
+  "color": "#b75527",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ウィーズリー家",
+        "en": "Weasley Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ロンが育った家族。",
+        "en": "The family Ron grew up with."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "molly_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "母",
+        "en": "Mother"
+      }
+    },
+    {
+      "id": "arthur_weasley",
+      "from": "hp2",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      }
+    },
+    {
+      "id": "ron_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "家族",
+        "en": "Family member"
+      }
+    },
+    {
+      "id": "ginny_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "家族",
+        "en": "Family member"
+      },
+      "primary": true
+    },
+    {
+      "id": "fred_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "家族",
+        "en": "Family member"
+      }
+    },
+    {
+      "id": "george_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "家族",
+        "en": "Family member"
+      }
+    },
+    {
+      "id": "percy_weasley",
+      "from": "hp1",
+      "role": {
+        "ja": "家族",
+        "en": "Family member"
+      }
+    },
+    {
+      "id": "bill_weasley",
+      "from": "hp7_1",
+      "role": {
+        "ja": "長男",
+        "en": "Eldest son"
+      }
+    },
+    {
+      "id": "fleur_delacour",
+      "from": "hp7_1",
+      "role": {
+        "ja": "ビルの妻",
+        "en": "Bill's wife"
+      }
+    },
+    {
+      "id": "hermione_granger",
+      "from": "hp7_2",
+      "role": {
+        "ja": "ロンの妻",
+        "en": "Ron's wife"
+      }
+    }
+  ],
+  "relations": []
+}

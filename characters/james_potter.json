@@ -1,0 +1,44 @@
+{
+  "id": "james_potter",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ジェームズ・ポッター",
+        "en": "James Potter"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "ハリーの父。ヴォルデモートに殺され、みぞの鏡に姿を見せる。",
+        "en": "Harry's father was killed by Voldemort; Harry sees him in the Mirror of Erised."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/James_Potter_I",
+            "en": "https://harrypotter.fandom.com/wiki/James_Potter_I"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp3",
+      "summary": {
+        "ja": "シリウスではなく、友人のペティグリューが一家を裏切ったと分かる。",
+        "en": "It emerges that his friend Pettigrew, not Sirius, betrayed the family."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "spouse",
+      "target": "lily_potter",
+      "from": "hp1"
+    }
+  ]
+}

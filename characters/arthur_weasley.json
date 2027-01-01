@@ -1,0 +1,38 @@
+{
+  "id": "arthur_weasley",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "アーサー・ウィーズリー",
+        "en": "Arthur Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ロンたちの父で魔法省に勤める。マグルの暮らしに興味を持つ。",
+        "en": "Ron's father works at the Ministry and is curious about Muggle life."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Arthur_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/Arthur_Weasley"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "騎士団の任務中に大蛇に襲われるが、ハリーが異変に気づいて助かる。",
+        "en": "Is attacked by a snake on Order duty and survives after Harry alerts others."
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,49 @@
+{
+  "id": "malfoy_family",
+  "category": "other",
+  "appear_at": "hp1",
+  "color": "#5f627f",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "マルフォイ家",
+        "en": "Malfoy Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ドラコが育った家族。",
+        "en": "The family Draco grew up with."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "draco_malfoy",
+      "from": "hp1",
+      "role": {
+        "ja": "息子",
+        "en": "Son"
+      }
+    },
+    {
+      "id": "lucius_malfoy",
+      "from": "hp2",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      }
+    },
+    {
+      "id": "narcissa_malfoy",
+      "from": "hp6",
+      "role": {
+        "ja": "母",
+        "en": "Mother"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

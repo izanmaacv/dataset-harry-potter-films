@@ -1,0 +1,38 @@
+{
+  "id": "kingsley_shacklebolt",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "キングズリー・シャックルボルト",
+        "en": "Kingsley Shacklebolt"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "魔法省の闇祓い。不死鳥の騎士団の一員としてハリーを護衛する。",
+        "en": "A Ministry Auror who helps protect Harry as a member of the Order."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt",
+            "en": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "魔法省の陥落を、守護霊を通じて結婚式の参列者に知らせる。",
+        "en": "Uses his Patronus to warn the wedding guests that the Ministry has fallen."
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "luna_lovegood",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ルーナ・ラブグッド",
+        "en": "Luna Lovegood"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "レイブンクローの生徒。ハリーと同じようにセストラルが見える。",
+        "en": "A Ravenclaw student who, like Harry, can see Thestrals."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Luna_Lovegood",
+            "en": "https://harrypotter.fandom.com/wiki/Luna_Lovegood"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "死喰い人に捕らわれ、マルフォイ邸の地下牢からドビーに救われる。",
+        "en": "Is held by Death Eaters and rescued from the Malfoys' cellar by Dobby."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ハリーに灰色のレディを訪ねるよう助言する。",
+        "en": "Directs Harry to the Grey Lady for help finding the diadem."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "xenophilius_lovegood",
+      "from": "hp7_1",
+      "kind": "biological"
+    }
+  ]
+}

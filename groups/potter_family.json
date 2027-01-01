@@ -1,0 +1,56 @@
+{
+  "id": "potter_family",
+  "category": "other",
+  "appear_at": "hp1",
+  "color": "#b16733",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ポッター家",
+        "en": "Potter Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ハリーと両親の家族。",
+        "en": "Harry and his parents."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "harry_potter",
+      "from": "hp1",
+      "role": {
+        "ja": "息子",
+        "en": "Son"
+      }
+    },
+    {
+      "id": "james_potter",
+      "from": "hp1",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      }
+    },
+    {
+      "id": "lily_potter",
+      "from": "hp1",
+      "role": {
+        "ja": "母",
+        "en": "Mother"
+      }
+    },
+    {
+      "id": "ginny_weasley",
+      "from": "hp7_2",
+      "role": {
+        "ja": "ハリーの妻",
+        "en": "Harry's wife"
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "dolores_umbridge",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ドローレス・アンブリッジ",
+        "en": "Dolores Umbridge"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "魔法省から派遣された教師。実技を禁じ、ホグワーツの統制を強める。",
+        "en": "Sent from the Ministry, she bans practical defensive magic and tightens control over Hogwarts."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Dolores_Umbridge",
+            "en": "https://harrypotter.fandom.com/wiki/Dolores_Umbridge"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "魔法省でマグル生まれの魔法使いを尋問し、分霊箱のロケットを身につけている。",
+        "en": "Interrogates Muggle-borns at the Ministry while wearing the Horcrux locket."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "cornelius_fudge",
+      "from": "hp5",
+      "to": "hp5"
+    },
+    {
+      "type": "hostile",
+      "target": "harry_potter",
+      "from": "hp5",
+      "to": "hp5"
+    },
+    {
+      "type": "hostile",
+      "target": "sybill_trelawney",
+      "from": "hp5",
+      "to": "hp5"
+    }
+  ]
+}

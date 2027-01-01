@@ -1,0 +1,65 @@
+{
+  "id": "george_weasley",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ジョージ・ウィーズリー",
+        "en": "George Weasley"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ロンの兄で、フレッドの双子の弟。",
+        "en": "One of Ron's older brothers and Fred's twin."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/George_Weasley",
+            "en": "https://harrypotter.fandom.com/wiki/George_Weasley"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "フレッドとともにアンブリッジに反抗し、花火を打ち上げて学校を去る。",
+        "en": "With Fred, defies Umbridge and leaves school in a blaze of fireworks."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ハリーを移送する作戦で片耳を失う。",
+        "en": "Loses an ear during the operation to move Harry to safety."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツの戦いで双子のフレッドを失う。",
+        "en": "Loses his twin Fred in the Battle of Hogwarts."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "molly_weasley",
+      "from": "hp1",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "arthur_weasley",
+      "from": "hp2",
+      "kind": "biological"
+    }
+  ]
+}

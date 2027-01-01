@@ -1,0 +1,46 @@
+{
+  "id": "alastor_moody",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "アラスター・ムーディ",
+        "en": "Alastor Moody"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "元闇祓い。バーテミウス・クラウチ・ジュニアに監禁され、姿を使われていた。",
+        "en": "A former Auror, imprisoned by Barty Crouch Jr., who impersonated him."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Alastor_Moody",
+            "en": "https://harrypotter.fandom.com/wiki/Alastor_Moody"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "不死鳥の騎士団の一員としてハリーを迎えに来る。",
+        "en": "Helps escort Harry as a member of the Order of the Phoenix."
+      }
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ハリーを安全な場所へ移す作戦中に命を落とす。",
+        "en": "Is killed during the operation to move Harry to safety."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": []
+}

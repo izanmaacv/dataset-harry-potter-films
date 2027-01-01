@@ -1,0 +1,125 @@
+{
+  "id": "order_of_the_phoenix",
+  "category": "faction",
+  "appear_at": "hp5",
+  "color": "#b45322",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "不死鳥の騎士団",
+        "en": "Order of the Phoenix"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ヴォルデモートに対抗するため、ダンブルドアが結成した組織。",
+        "en": "The organisation Dumbledore founded to resist Voldemort."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "albus_dumbledore",
+      "from": "hp5",
+      "to": "hp6",
+      "role": {
+        "ja": "創設者・指導者",
+        "en": "Founder and leader"
+      }
+    },
+    {
+      "id": "sirius_black",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "remus_lupin",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "alastor_moody",
+      "from": "hp5",
+      "to": "hp7_1",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "molly_weasley",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "arthur_weasley",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "nymphadora_tonks",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "kingsley_shacklebolt",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "bill_weasley",
+      "from": "hp7_1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "fleur_delacour",
+      "from": "hp7_1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "ダンブルドアの密命を受けた協力者",
+        "en": "Agent acting on Dumbledore's instructions"
+      },
+      "reveal_at": "hp7_2",
+      "primary": true
+    }
+  ],
+  "relations": []
+}

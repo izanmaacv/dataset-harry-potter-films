@@ -1,0 +1,40 @@
+{
+  "id": "ravenclaw",
+  "category": "house",
+  "appear_at": "hp1",
+  "color": "#284d89",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "レイブンクロー",
+        "en": "Ravenclaw"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツの四つの寮の一つ。",
+        "en": "One of the four houses at Hogwarts."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "cho_chang",
+      "from": "hp4",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "luna_lovegood",
+      "from": "hp5",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    }
+  ],
+  "relations": []
+}

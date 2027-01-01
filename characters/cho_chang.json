@@ -1,0 +1,38 @@
+{
+  "id": "cho_chang",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "チョウ・チャン",
+        "en": "Cho Chang"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "レイブンクローの生徒。セドリックとクリスマスのダンスパーティーに出る。",
+        "en": "A Ravenclaw student who goes to the Yule Ball with Cedric."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Cho_Chang",
+            "en": "https://harrypotter.fandom.com/wiki/Cho_Chang"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ハリーと親しくなり、ダンブルドア軍団に参加する。真実薬を飲まされて練習場所を明かす。",
+        "en": "Grows close to Harry and joins Dumbledore's Army. Forced to take Veritaserum, she gives away its meeting place."
+      }
+    }
+  ],
+  "relations": []
+}

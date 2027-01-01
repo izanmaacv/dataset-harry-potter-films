@@ -1,0 +1,31 @@
+{
+  "id": "xenophilius_lovegood",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "ゼノフィリウス・ラブグッド",
+        "en": "Xenophilius Lovegood"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ルーナの父。死の秘宝を説明し、娘を取り戻そうと死喰い人を呼ぶ。",
+        "en": "Luna's father explains the Deathly Hallows and summons the Death Eaters in a bid to get her back."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Xenophilius_Lovegood",
+            "en": "https://harrypotter.fandom.com/wiki/Xenophilius_Lovegood"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}
