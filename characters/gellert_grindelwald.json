@@ -1,0 +1,38 @@
+{
+  "id": "gellert_grindelwald",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "ゲラート・グリンデルバルド",
+        "en": "Gellert Grindelwald"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "若い頃にニワトコの杖を盗んだ魔法使い。獄中でヴォルデモートの訪問を受ける。",
+        "en": "A wizard who stole the Elder Wand in his youth and is visited in prison by Voldemort."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/gellert-grindelwald/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/gellert-grindelwald/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "lord_voldemort",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    }
+  ]
+}

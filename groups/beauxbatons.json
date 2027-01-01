@@ -1,0 +1,49 @@
+{
+  "id": "beauxbatons",
+  "category": "organization",
+  "appear_at": "hp4",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "ボーバトン魔法アカデミー",
+        "en": "Beauxbatons Academy of Magic"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "マクシームが率いる魔法学校。フラーが対抗試合の代表に選ばれる。",
+        "en": "The school led by Madame Maxime, with Fleur chosen as its Triwizard champion."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "olympe_maxime",
+      "from": "hp4",
+      "role": {
+        "ja": "校長",
+        "en": "Headmistress"
+      }
+    },
+    {
+      "id": "fleur_delacour",
+      "from": "hp4",
+      "to": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "fleur_delacour",
+      "from": "hp7_1",
+      "role": {
+        "ja": "卒業生",
+        "en": "Alumna"
+      }
+    }
+  ],
+  "relations": []
+}

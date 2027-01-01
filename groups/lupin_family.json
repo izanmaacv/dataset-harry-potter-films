@@ -1,0 +1,48 @@
+{
+  "id": "lupin_family",
+  "category": "other",
+  "appear_at": "hp7_1",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "ルーピン家",
+        "en": "Lupin Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "リーマス・ルーピンとニンファドーラ・トンクスの家族。",
+        "en": "The family of Remus Lupin and Nymphadora Tonks."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "remus_lupin",
+      "from": "hp7_1",
+      "role": {
+        "ja": "夫",
+        "en": "Husband"
+      }
+    },
+    {
+      "id": "nymphadora_tonks",
+      "from": "hp7_1",
+      "role": {
+        "ja": "妻",
+        "en": "Wife"
+      }
+    },
+    {
+      "id": "teddy_lupin",
+      "from": "hp7_2",
+      "role": {
+        "ja": "息子",
+        "en": "Son"
+      }
+    }
+  ],
+  "relations": []
+}

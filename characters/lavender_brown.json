@@ -1,0 +1,59 @@
+{
+  "id": "lavender_brown",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "ラベンダー・ブラウン",
+        "en": "Lavender Brown"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ハリーと同学年のグリフィンドール生。",
+        "en": "A Gryffindor in Harry's year."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/lavender-brown/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/lavender-brown/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "クィディッチの試合をきっかけにロンと交際するが、後に別れる。",
+        "en": "Starts dating Ron after a Quidditch match; the relationship later ends."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "status": "unknown",
+      "summary": {
+        "ja": "ホグワーツの戦いでグレイバックに襲われる。",
+        "en": "Greyback attacks her during the Battle of Hogwarts."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "lover",
+      "target": "ron_weasley",
+      "from": "hp6",
+      "to": "hp6"
+    },
+    {
+      "type": "hostile",
+      "target": "fenrir_greyback",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "lovegood_family",
+  "category": "other",
+  "appear_at": "hp5",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ラブグッド家",
+        "en": "Lovegood Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ルーナの家族。",
+        "en": "Luna Lovegood's family."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "luna_lovegood",
+      "from": "hp5",
+      "role": {
+        "ja": "娘",
+        "en": "Daughter"
+      },
+      "primary": true
+    },
+    {
+      "id": "xenophilius_lovegood",
+      "from": "hp7_1",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "aragog",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "アラゴグ",
+        "en": "Aragog"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ハグリッドが育てた大グモ。秘密の部屋をめぐる昔の事件について語る。",
+        "en": "A giant spider raised by Hagrid, who tells Harry and Ron about the earlier Chamber of Secrets attack."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Aragog",
+            "en": "https://harrypotter.fandom.com/wiki/Aragog"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp6",
+      "status": "dead",
+      "summary": {
+        "ja": "死後、ハグリッドが埋葬する。葬儀にはハリーとスラグホーンも立ち会う。",
+        "en": "Hagrid buries him, with Harry and Slughorn attending the funeral."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "rubeus_hagrid",
+      "from": "hp2",
+      "to": "hp6"
+    }
+  ]
+}

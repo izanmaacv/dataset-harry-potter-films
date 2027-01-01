@@ -1,0 +1,52 @@
+{
+  "id": "pius_thicknesse",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "パイアス・シックネス",
+        "en": "Pius Thicknesse"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ヴォルデモートの支配下にある魔法省で、スクリムジョールの後を継ぐ。",
+        "en": "Succeeds Scrimgeour as Minister under Voldemort's control."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Pius_Thicknesse",
+            "en": "https://harrypotter.fandom.com/wiki/Pius_Thicknesse"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "status": "dead",
+      "summary": {
+        "ja": "ヴォルデモートの支配下にある魔法大臣。ホグワーツの戦いのさなかにヴォルデモートに殺される。",
+        "en": "Minister for Magic under Voldemort's control, killed by Voldemort during the Battle of Hogwarts."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "succeeds",
+      "target": "rufus_scrimgeour",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    },
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp7_1",
+      "to": "hp7_2"
+    }
+  ]
+}

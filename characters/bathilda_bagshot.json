@@ -1,0 +1,38 @@
+{
+  "id": "bathilda_bagshot",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "バチルダ・バグショット",
+        "en": "Bathilda Bagshot"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "ゴドリックの谷に住んでいた魔法史家。ナギニがその姿を借りてハリーをおびき寄せる。",
+        "en": "A historian from Godric's Hollow whose appearance Nagini uses to lure Harry into a trap."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Bathilda_Bagshot",
+            "en": "https://harrypotter.fandom.com/wiki/Bathilda_Bagshot"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "nagini",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    }
+  ]
+}

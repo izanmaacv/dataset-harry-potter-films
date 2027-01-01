@@ -25,7 +25,8 @@
       "role": {
         "ja": "家族",
         "en": "Family member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "bellatrix_lestrange",
@@ -42,6 +43,22 @@
         "en": "Bellatrix's sister"
       },
       "reveal_at": "hp6"
+    },
+    {
+      "id": "kreacher",
+      "from": "hp5",
+      "role": {
+        "ja": "屋敷しもべ妖精",
+        "en": "House-elf"
+      }
+    },
+    {
+      "id": "regulus_black",
+      "from": "hp7_1",
+      "role": {
+        "ja": "シリウスの弟",
+        "en": "Sirius's brother"
+      }
     }
   ],
   "relations": []

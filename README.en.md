@@ -65,6 +65,9 @@ Japanese names and release years follow Warner Bros. Japan's [film listings and 
 | Bill Weasley | Starts in *Deathly Hallows – Part 1*, when he appears in person; background photos do not count. |
 | Cho Chang | Gives away the meeting place under Veritaserum in *Order of the Phoenix*; this is not treated as a voluntary betrayal. |
 | Peter Pettigrew | Dobby stuns him in *Deathly Hallows – Part 1*. The films do not confirm his fate, so it is marked unknown. |
+| Hogwarts houses | House roles are based on the films' dialogue, uniforms, and on-screen roles. A house is not assigned to a former student based only on a tie to the house's other alumni. |
+| Padma Patil | The films place both Patil twins in Gryffindor; [Padma is a Ravenclaw only in the books](https://www.hp-lexicon.org/character/patil-family/padma-patil/#notes). |
+| House-elves and other beings | Speaking or plot-relevant characters such as Kreacher, Aragog, and Nagini are included. Winky does not appear in the films. |
 | Book-only details | Birth years, family ties, and jobs after Hogwarts that cannot be confirmed from the films are not included. |
 
 </details>

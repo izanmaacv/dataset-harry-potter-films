@@ -1,0 +1,68 @@
+{
+  "id": "azkaban_prisoners",
+  "category": "organization",
+  "appear_at": "hp2",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "アズカバンの囚人",
+        "en": "Azkaban Prisoners"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "魔法界の監獄に収監された者たち。秘密の部屋の事件でハグリッドも一時収監される。",
+        "en": "People held at the wizarding prison, including Hagrid during the Chamber of Secrets investigation."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Azkaban",
+            "en": "https://harrypotter.fandom.com/wiki/Azkaban"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "rubeus_hagrid",
+      "from": "hp2",
+      "role": {
+        "ja": "元囚人",
+        "en": "Former prisoner"
+      }
+    },
+    {
+      "id": "sirius_black",
+      "from": "hp3",
+      "role": {
+        "ja": "元囚人",
+        "en": "Former prisoner"
+      }
+    },
+    {
+      "id": "bellatrix_lestrange",
+      "from": "hp5",
+      "role": {
+        "ja": "元囚人",
+        "en": "Former prisoner"
+      }
+    },
+    {
+      "id": "igor_karkaroff",
+      "from": "hp4",
+      "role": {
+        "ja": "元囚人",
+        "en": "Former prisoner"
+      }
+    }
+  ],
+  "relations": []
+}

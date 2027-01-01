@@ -1,0 +1,45 @@
+{
+  "id": "gregory_goyle",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "グレゴリー・ゴイル",
+        "en": "Gregory Goyle"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ドラコと行動を共にするスリザリン生。",
+        "en": "A Slytherin student who sticks with Draco."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/gregory-goyle/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/gregory-goyle/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "status": "dead",
+      "summary": {
+        "ja": "必要の部屋で放った炎が暴走し、命を落とす。",
+        "en": "Dies when the fire he starts in the Room of Requirement rages out of control."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "draco_malfoy",
+      "from": "hp1"
+    }
+  ]
+}

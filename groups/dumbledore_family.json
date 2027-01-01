@@ -1,0 +1,49 @@
+{
+  "id": "dumbledore_family",
+  "category": "other",
+  "appear_at": "hp1",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ダンブルドア家",
+        "en": "Dumbledore Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツの校長アルバス・ダンブルドアの家族。",
+        "en": "The family of Hogwarts headmaster Albus Dumbledore."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "albus_dumbledore",
+      "from": "hp1",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "primary": true
+    },
+    {
+      "id": "aberforth_dumbledore",
+      "from": "hp7_2",
+      "role": {
+        "ja": "弟",
+        "en": "Brother"
+      }
+    },
+    {
+      "id": "ariana_dumbledore",
+      "from": "hp7_2",
+      "role": {
+        "ja": "姉妹",
+        "en": "Sister"
+      }
+    }
+  ],
+  "relations": []
+}

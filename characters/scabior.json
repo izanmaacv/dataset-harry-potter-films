@@ -1,0 +1,52 @@
+{
+  "id": "scabior",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "スカビオール",
+        "en": "Scabior"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "人さらいの一人。ハリーたちを捕まえ、マルフォイ邸へ連れて行く。",
+        "en": "A Snatcher who helps capture the trio and takes them to Malfoy Manor."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Scabior",
+            "en": "https://harrypotter.fandom.com/wiki/Scabior"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "status": "dead",
+      "summary": {
+        "ja": "ホグワーツの橋でネビルを追い、橋の崩落に巻き込まれる。",
+        "en": "Chases Neville onto the Hogwarts bridge and falls when it collapses."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "harry_potter",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    },
+    {
+      "type": "hostile",
+      "target": "neville_longbottom",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bogrod",
+  "appear_at": "hp7_2",
+  "states": [
+    {
+      "from": "hp7_2",
+      "name": {
+        "ja": "ボグロッド",
+        "en": "Bogrod"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "グリンゴッツのゴブリン。魔法で操られ金庫を開け、番竜の炎に巻き込まれる。",
+        "en": "A Gringotts goblin who is magically compelled to open a vault and dies in the guard dragon's fire."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Bogrod",
+            "en": "https://harrypotter.fandom.com/wiki/Bogrod"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

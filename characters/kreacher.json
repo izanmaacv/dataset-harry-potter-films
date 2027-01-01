@@ -1,0 +1,51 @@
+{
+  "id": "kreacher",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "クリーチャー",
+        "en": "Kreacher"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ブラック家の屋敷しもべ妖精。グリモールド・プレイスの屋敷に住む。",
+        "en": "The Black family's house-elf at Grimmauld Place."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Kreacher",
+            "en": "https://harrypotter.fandom.com/wiki/Kreacher"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "レギュラスのロケットを覚えており、それを持ち出したマンダンガスを連れて来る。",
+        "en": "Remembers Regulus's locket and brings back Mundungus, who took it."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "sirius_black",
+      "from": "hp5",
+      "to": "hp5"
+    },
+    {
+      "type": "serves",
+      "target": "regulus_black",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    }
+  ]
+}

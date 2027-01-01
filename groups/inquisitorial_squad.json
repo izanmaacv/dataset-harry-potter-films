@@ -1,0 +1,85 @@
+{
+  "id": "inquisitorial_squad",
+  "category": "faction",
+  "appear_at": "hp5",
+  "color": "#526b51",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "尋問官親衛隊",
+        "en": "Inquisitorial Squad"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "アンブリッジが生徒を募り、校則違反やダンブルドア軍団の活動を取り締まる。",
+        "en": "Umbridge recruits students to enforce her rules and uncover Dumbledore's Army."
+      }
+    },
+    {
+      "from": "hp6",
+      "status": "dissolved"
+    }
+  ],
+  "belongs_to": [
+    {
+      "id": "hogwarts",
+      "from": "hp5"
+    }
+  ],
+  "members": [
+    {
+      "id": "dolores_umbridge",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "指導者",
+        "en": "Leader"
+      }
+    },
+    {
+      "id": "draco_malfoy",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "vincent_crabbe",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "gregory_goyle",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "pansy_parkinson",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "dumbledores_army",
+      "from": "hp5",
+      "to": "hp5"
+    }
+  ]
+}

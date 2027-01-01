@@ -1,0 +1,33 @@
+{
+  "id": "lestrange_family",
+  "category": "other",
+  "appear_at": "hp5",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "レストレンジ家",
+        "en": "Lestrange Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ベラトリックス・レストレンジの家。",
+        "en": "The family of Bellatrix Lestrange."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "bellatrix_lestrange",
+      "from": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

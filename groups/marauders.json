@@ -1,0 +1,72 @@
+{
+  "id": "marauders",
+  "category": "organization",
+  "appear_at": "hp3",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "忍びの地図の作者たち",
+        "en": "The Marauders"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツの校内と人の動きを示す「忍びの地図」を作った四人。",
+        "en": "Four friends who made the Marauder's Map, which shows Hogwarts and the people moving through it."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Marauders",
+            "en": "https://harrypotter.fandom.com/wiki/Marauders"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "remus_lupin",
+      "from": "hp3",
+      "role": {
+        "ja": "ムーニー",
+        "en": "Moony"
+      },
+      "primary": true
+    },
+    {
+      "id": "peter_pettigrew",
+      "from": "hp3",
+      "role": {
+        "ja": "ワームテール",
+        "en": "Wormtail"
+      },
+      "primary": true
+    },
+    {
+      "id": "sirius_black",
+      "from": "hp3",
+      "role": {
+        "ja": "パッドフット",
+        "en": "Padfoot"
+      },
+      "primary": true
+    },
+    {
+      "id": "james_potter",
+      "from": "hp3",
+      "role": {
+        "ja": "プロングズ",
+        "en": "Prongs"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

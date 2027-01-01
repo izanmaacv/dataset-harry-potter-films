@@ -1,0 +1,67 @@
+{
+  "id": "seamus_finnigan",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "シェーマス・フィネガン",
+        "en": "Seamus Finnigan"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "グリフィンドールの新入生。魔法の練習中によく爆発を起こす。",
+        "en": "A first-year Gryffindor whose spells often end in explosions."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/seamus-finnigan/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/seamus-finnigan/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "はじめはハリーの話を疑うが、後に謝ってダンブルドア軍団に加わる。",
+        "en": "Initially doubts Harry's account, then apologizes and joins Dumbledore's Army."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ホグワーツを守るため、ネビルと橋に罠を仕掛ける。",
+        "en": "Helps Neville prepare a trap at the bridge to defend Hogwarts."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "dean_thomas",
+      "from": "hp1"
+    },
+    {
+      "type": "ally",
+      "target": "neville_longbottom",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    },
+    {
+      "type": "hostile",
+      "target": "harry_potter",
+      "from": "hp5",
+      "to": "hp5",
+      "label": {
+        "ja": "ヴォルデモート復活をめぐる対立",
+        "en": "Dispute over Voldemort’s return"
+      }
+    }
+  ]
+}

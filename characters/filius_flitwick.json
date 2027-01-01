@@ -1,0 +1,31 @@
+{
+  "id": "filius_flitwick",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "フィリウス・フリットウィック",
+        "en": "Filius Flitwick"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ホグワーツの呪文学の先生。生徒に浮遊呪文を教える。",
+        "en": "Hogwarts' Charms professor, who teaches the first-years the Levitation Charm."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/filius-flitwick/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/filius-flitwick/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

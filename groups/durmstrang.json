@@ -1,0 +1,42 @@
+{
+  "id": "durmstrang",
+  "category": "organization",
+  "appear_at": "hp4",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "ダームストラング専門学校",
+        "en": "Durmstrang Institute"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "三大魔法学校対抗試合に代表団を送り、クラムが代表選手に選ばれる。",
+        "en": "The school that sends a delegation to the Triwizard Tournament, where Krum is chosen as its champion."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "igor_karkaroff",
+      "from": "hp4",
+      "role": {
+        "ja": "校長",
+        "en": "Headmaster"
+      },
+      "primary": true
+    },
+    {
+      "id": "viktor_krum",
+      "from": "hp4",
+      "role": {
+        "ja": "第4作で在籍",
+        "en": "Attended Durmstrang in Film 4"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

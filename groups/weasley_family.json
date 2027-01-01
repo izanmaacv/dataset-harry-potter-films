@@ -41,7 +41,8 @@
       "role": {
         "ja": "家族",
         "en": "Family member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "ginny_weasley",
@@ -58,7 +59,8 @@
       "role": {
         "ja": "家族",
         "en": "Family member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "george_weasley",
@@ -66,7 +68,8 @@
       "role": {
         "ja": "家族",
         "en": "Family member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "percy_weasley",
@@ -74,7 +77,8 @@
       "role": {
         "ja": "家族",
         "en": "Family member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "bill_weasley",
@@ -90,7 +94,8 @@
       "role": {
         "ja": "ビルの妻",
         "en": "Bill's wife"
-      }
+      },
+      "primary": true
     },
     {
       "id": "hermione_granger",
@@ -98,7 +103,8 @@
       "role": {
         "ja": "ロンの妻",
         "en": "Ron's wife"
-      }
+      },
+      "primary": true
     }
   ],
   "relations": []

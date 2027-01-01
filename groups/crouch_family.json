@@ -1,0 +1,40 @@
+{
+  "id": "crouch_family",
+  "category": "other",
+  "appear_at": "hp4",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "クラウチ家",
+        "en": "Crouch Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "魔法省職員バーテミウス・クラウチと、その息子の家族。",
+        "en": "The family of Ministry official Barty Crouch and his son."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "barty_crouch_sr",
+      "from": "hp4",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      }
+    },
+    {
+      "id": "barty_crouch_jr",
+      "from": "hp4",
+      "role": {
+        "ja": "息子",
+        "en": "Son"
+      }
+    }
+  ],
+  "relations": []
+}

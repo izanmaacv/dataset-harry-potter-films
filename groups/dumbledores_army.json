@@ -29,7 +29,6 @@
     {
       "id": "harry_potter",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "指導役",
         "en": "Instructor"
@@ -38,7 +37,6 @@
     {
       "id": "ron_weasley",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "発足に協力",
         "en": "Co-organiser"
@@ -47,7 +45,6 @@
     {
       "id": "hermione_granger",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "発足に協力",
         "en": "Co-organiser"
@@ -56,7 +53,6 @@
     {
       "id": "cho_chang",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
@@ -65,7 +61,6 @@
     {
       "id": "ginny_weasley",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
@@ -74,7 +69,6 @@
     {
       "id": "luna_lovegood",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
@@ -83,25 +77,24 @@
     {
       "id": "neville_longbottom",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      }
+      },
+      "to": "hp7_1"
     },
     {
       "id": "fred_weasley",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      }
+      },
+      "to": "hp7_2"
     },
     {
       "id": "george_weasley",
       "from": "hp5",
-      "to": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
@@ -110,25 +103,46 @@
     {
       "id": "neville_longbottom",
       "from": "hp7_2",
-      "to": "hp7_2",
       "role": {
         "ja": "校内の抵抗を率いる",
         "en": "Leads the resistance at Hogwarts"
       }
     },
     {
-      "id": "ginny_weasley",
-      "from": "hp7_2",
-      "to": "hp7_2",
+      "id": "seamus_finnigan",
+      "from": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"
       }
     },
     {
-      "id": "luna_lovegood",
-      "from": "hp7_2",
-      "to": "hp7_2",
+      "id": "dean_thomas",
+      "from": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "lavender_brown",
+      "from": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "parvati_patil",
+      "from": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "padma_patil",
+      "from": "hp5",
       "role": {
         "ja": "メンバー",
         "en": "Member"

@@ -1,0 +1,38 @@
+{
+  "id": "gabrielle_delacour",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "ガブリエル・デラクール",
+        "en": "Gabrielle Delacour"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "フラーの妹。対抗試合の第二の課題で湖底から救出される。",
+        "en": "Fleur's little sister, rescued from the Black Lake in the second task."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Gabrielle_Delacour",
+            "en": "https://harrypotter.fandom.com/wiki/Gabrielle_Delacour"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "sibling",
+      "target": "fleur_delacour",
+      "from": "hp4",
+      "kind": "blood"
+    }
+  ]
+}

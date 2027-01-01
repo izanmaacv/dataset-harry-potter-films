@@ -1,0 +1,48 @@
+{
+  "id": "snatchers",
+  "category": "faction",
+  "appear_at": "hp7_1",
+  "color": "#775944",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "人さらい",
+        "en": "Snatchers"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ヴォルデモートが魔法省を支配する中、追われる魔法使いを捕らえる一団。",
+        "en": "Bands that capture fugitives while the Ministry is under Voldemort's control."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "scabior",
+      "from": "hp7_1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "人さらい",
+        "en": "Snatcher"
+      }
+    },
+    {
+      "id": "fenrir_greyback",
+      "from": "hp7_1",
+      "role": {
+        "ja": "人さらい",
+        "en": "Snatcher"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "death_eaters",
+      "from": "hp7_1",
+      "to": "hp7_2"
+    }
+  ]
+}

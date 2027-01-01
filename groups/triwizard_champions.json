@@ -1,0 +1,61 @@
+{
+  "id": "triwizard_champions",
+  "category": "organization",
+  "appear_at": "hp4",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "三大魔法学校対抗試合の代表選手",
+        "en": "Triwizard Tournament Champions"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "炎のゴブレットに選ばれ、三つの課題に挑む四人の選手。",
+        "en": "Four contestants chosen by the Goblet of Fire to face the tournament's three tasks."
+      }
+    },
+    {
+      "from": "hp5",
+      "status": "dissolved"
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "harry_potter",
+      "from": "hp4",
+      "role": {
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
+      }
+    },
+    {
+      "id": "cedric_diggory",
+      "from": "hp4",
+      "role": {
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
+      }
+    },
+    {
+      "id": "fleur_delacour",
+      "from": "hp4",
+      "role": {
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
+      },
+      "primary": true
+    },
+    {
+      "id": "viktor_krum",
+      "from": "hp4",
+      "role": {
+        "ja": "代表選手（第4作）",
+        "en": "Champion (Film 4)"
+      }
+    }
+  ],
+  "relations": []
+}

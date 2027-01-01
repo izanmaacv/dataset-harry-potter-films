@@ -1,0 +1,51 @@
+{
+  "id": "longbottom_family",
+  "category": "other",
+  "appear_at": "hp1",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ロングボトム家",
+        "en": "Longbottom Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ネビル・ロングボトムの家族。",
+        "en": "Neville Longbottom's family."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "neville_longbottom",
+      "from": "hp1",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "primary": true
+    },
+    {
+      "id": "frank_longbottom",
+      "from": "hp5",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      },
+      "primary": true
+    },
+    {
+      "id": "alice_longbottom",
+      "from": "hp5",
+      "role": {
+        "ja": "母",
+        "en": "Mother"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

@@ -119,6 +119,14 @@
       },
       "reveal_at": "hp7_2",
       "primary": true
+    },
+    {
+      "id": "mundungus_fletcher",
+      "from": "hp7_1",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
     }
   ],
   "relations": []

@@ -1,0 +1,31 @@
+{
+  "id": "lee_jordan",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "リー・ジョーダン",
+        "en": "Lee Jordan"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "クィディッチの試合を実況するグリフィンドール生。",
+        "en": "A Gryffindor who commentates on Quidditch matches."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Lee_Jordan",
+            "en": "https://harrypotter.fandom.com/wiki/Lee_Jordan"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

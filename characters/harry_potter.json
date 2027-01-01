@@ -170,6 +170,18 @@
       "type": "spouse",
       "target": "ginny_weasley",
       "from": "hp7_2"
+    },
+    {
+      "type": "disciple_of",
+      "target": "filius_flitwick",
+      "from": "hp1",
+      "to": "hp1"
+    },
+    {
+      "type": "disciple_of",
+      "target": "rolanda_hooch",
+      "from": "hp1",
+      "to": "hp1"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": "pomona_sprout",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "ポモーナ・スプラウト",
+        "en": "Pomona Sprout"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "薬草学の先生。育てたマンドレイクが石化した生徒を治すのに役立つ。",
+        "en": "The Herbology professor whose Mandrakes help cure the petrified students."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/pomona-sprout/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/pomona-sprout/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "poppy_pomfrey",
+      "from": "hp2",
+      "to": "hp2"
+    }
+  ]
+}

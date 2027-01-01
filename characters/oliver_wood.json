@@ -1,0 +1,38 @@
+{
+  "id": "oliver_wood",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "オリバー・ウッド",
+        "en": "Oliver Wood"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "グリフィンドールの主将。新入りのハリーにクィディッチのルールを教える。",
+        "en": "Captains Gryffindor's team and teaches Harry the rules of Quidditch."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Oliver_Wood",
+            "en": "https://harrypotter.fandom.com/wiki/Oliver_Wood"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp1",
+      "to": "hp2"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "frank_longbottom",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "フランク・ロングボトム",
+        "en": "Frank Longbottom"
+      },
+      "status": "unknown",
+      "summary": {
+        "ja": "妻とともに磔の呪いで拷問された闇祓い。魔法省の裁判の記憶で名が出る。",
+        "en": "An Auror named in a Ministry trial memory as a victim of the Cruciatus Curse, along with his wife."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Frank_Longbottom",
+            "en": "https://harrypotter.fandom.com/wiki/Frank_Longbottom"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp5",
+      "summary": {
+        "ja": "ネビルの父だと明かされる。シリウスが見せた昔の騎士団の写真に写っている。",
+        "en": "Is identified as Neville's father in a photograph of the original Order."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "spouse",
+      "target": "alice_longbottom",
+      "from": "hp5"
+    },
+    {
+      "type": "hostile",
+      "target": "bellatrix_lestrange",
+      "from": "hp5",
+      "to": "hp5"
+    }
+  ]
+}

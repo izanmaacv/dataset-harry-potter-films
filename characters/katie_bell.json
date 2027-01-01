@@ -1,0 +1,45 @@
+{
+  "id": "katie_bell",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ケイティ・ベル",
+        "en": "Katie Bell"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "グリフィンドールのクィディッチ選手。",
+        "en": "A player on Gryffindor's Quidditch team."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Katie_Bell",
+            "en": "https://harrypotter.fandom.com/wiki/Katie_Bell"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp6",
+      "summary": {
+        "ja": "呪われた首飾りに触れて重傷を負い、治療を受けて学校へ戻る。",
+        "en": "Is badly injured by a cursed necklace, but recovers and returns to school."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "draco_malfoy",
+      "from": "hp6",
+      "to": "hp6"
+    }
+  ]
+}

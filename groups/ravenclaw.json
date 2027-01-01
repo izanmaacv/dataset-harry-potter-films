@@ -34,6 +34,22 @@
         "ja": "生徒",
         "en": "Student"
       }
+    },
+    {
+      "id": "filius_flitwick",
+      "from": "hp1",
+      "role": {
+        "ja": "寮監",
+        "en": "Head of House"
+      }
+    },
+    {
+      "id": "helena_ravenclaw",
+      "from": "hp7_2",
+      "role": {
+        "ja": "寮つきゴースト",
+        "en": "House ghost"
+      }
     }
   ],
   "relations": []

@@ -1,0 +1,31 @@
+{
+  "id": "rolanda_hooch",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ローランダ・フーチ",
+        "en": "Rolanda Hooch"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "新入生にほうきでの飛び方を教え、クィディッチの審判も務める。",
+        "en": "Gives first-years their flying lessons and referees Quidditch."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/rolanda-hooch/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/rolanda-hooch/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cormac_mclaggen",
+  "appear_at": "hp6",
+  "states": [
+    {
+      "from": "hp6",
+      "name": {
+        "ja": "コーマック・マクラーゲン",
+        "en": "Cormac McLaggen"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "クィディッチのキーパーの座をロンと争うグリフィンドール生。",
+        "en": "A Gryffindor who competes with Ron for the Keeper position."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Cormac_McLaggen",
+            "en": "https://harrypotter.fandom.com/wiki/Cormac_McLaggen"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

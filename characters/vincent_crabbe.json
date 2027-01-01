@@ -1,0 +1,37 @@
+{
+  "id": "vincent_crabbe",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ビンセント・クラッブ",
+        "en": "Vincent Crabbe"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ドラコと行動を共にするスリザリン生。",
+        "en": "A Slytherin student who is usually at Draco's side."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/vincent-crabbe/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/vincent-crabbe/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "draco_malfoy",
+      "from": "hp1"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "poppy_pomfrey",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "ポピー・ポンフリー",
+        "en": "Poppy Pomfrey"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ホグワーツの医務室で生徒を治療し、石化事件の被害者を看護する。",
+        "en": "Runs the Hogwarts hospital wing and cares for the victims of the petrifications."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/poppy-pomfrey/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/poppy-pomfrey/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

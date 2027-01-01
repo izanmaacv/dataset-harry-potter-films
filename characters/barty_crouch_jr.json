@@ -43,6 +43,18 @@
         "ja": "監禁・なりすまし",
         "en": "Imprisonment and impersonation"
       }
+    },
+    {
+      "type": "child_of",
+      "target": "barty_crouch_sr",
+      "from": "hp4",
+      "kind": "biological"
+    },
+    {
+      "type": "hostile",
+      "target": "frank_longbottom",
+      "from": "hp4",
+      "to": "hp4"
     }
   ]
 }

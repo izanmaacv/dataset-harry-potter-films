@@ -1,0 +1,42 @@
+{
+  "id": "patil_family",
+  "category": "other",
+  "appear_at": "hp4",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "パチル家",
+        "en": "Patil Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "パーバティとパドマの双子がいる家族。",
+        "en": "The family of twins Parvati and Padma Patil."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "parvati_patil",
+      "from": "hp4",
+      "role": {
+        "ja": "姉妹",
+        "en": "Sister"
+      },
+      "primary": true
+    },
+    {
+      "id": "padma_patil",
+      "from": "hp4",
+      "role": {
+        "ja": "姉妹",
+        "en": "Sister"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

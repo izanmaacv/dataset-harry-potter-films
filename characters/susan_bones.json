@@ -1,0 +1,31 @@
+{
+  "id": "susan_bones",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "スーザン・ボーンズ",
+        "en": "Susan Bones"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "組分け帽子からハッフルパフに選ばれる新入生。",
+        "en": "A first-year whom the Sorting Hat places in Hufflepuff."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Susan_Bones",
+            "en": "https://harrypotter.fandom.com/wiki/Susan_Bones"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

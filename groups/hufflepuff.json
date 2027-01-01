@@ -26,6 +26,30 @@
         "ja": "生徒",
         "en": "Student"
       }
+    },
+    {
+      "id": "susan_bones",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "justin_finch_fletchley",
+      "from": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "pomona_sprout",
+      "from": "hp2",
+      "role": {
+        "ja": "寮監",
+        "en": "Head of House"
+      }
     }
   ],
   "relations": []

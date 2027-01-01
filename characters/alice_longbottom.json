@@ -1,0 +1,38 @@
+{
+  "id": "alice_longbottom",
+  "appear_at": "hp5",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "アリス・ロングボトム",
+        "en": "Alice Longbottom"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ネビルの母。夫のフランクとともに、かつての騎士団の写真に写っている。",
+        "en": "Neville's mother, pictured with her husband Frank in a photograph of the original Order."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Alice_Longbottom",
+            "en": "https://harrypotter.fandom.com/wiki/Alice_Longbottom"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "bellatrix_lestrange",
+      "from": "hp5",
+      "to": "hp5"
+    }
+  ]
+}
