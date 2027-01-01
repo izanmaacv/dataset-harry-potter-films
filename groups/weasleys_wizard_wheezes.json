@@ -1,0 +1,42 @@
+{
+  "id": "weasleys_wizard_wheezes",
+  "category": "organization",
+  "appear_at": "hp6",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp6",
+      "name": {
+        "ja": "ウィーズリー・ウィザード・ウィーズ",
+        "en": "Weasleys' Wizard Wheezes"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "フレッドとジョージがダイアゴン横丁で開くいたずら用品店。",
+        "en": "Fred and George's joke shop in Diagon Alley."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "fred_weasley",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "店主",
+        "en": "Shopkeeper"
+      }
+    },
+    {
+      "id": "george_weasley",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "店主",
+        "en": "Shopkeeper"
+      }
+    }
+  ],
+  "relations": []
+}

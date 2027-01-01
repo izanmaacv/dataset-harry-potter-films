@@ -1,0 +1,83 @@
+{
+  "id": "original_order_of_the_phoenix",
+  "category": "other",
+  "appear_at": "hp5",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "かつての不死鳥の騎士団",
+        "en": "Original Order of the Phoenix"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ヴォルデモートとの最初の戦いに備え、ダンブルドアが結成した騎士団。シリウスが当時の写真をハリーに見せる。",
+        "en": "Dumbledore founded the original Order to fight Voldemort. Sirius shows Harry a photograph of its members."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "albus_dumbledore",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "創設者",
+        "en": "Founder"
+      },
+      "primary": true
+    },
+    {
+      "id": "sirius_black",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "james_potter",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "primary": true
+    },
+    {
+      "id": "lily_potter",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "primary": true
+    },
+    {
+      "id": "frank_longbottom",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "primary": true
+    },
+    {
+      "id": "alice_longbottom",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

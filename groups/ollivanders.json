@@ -1,0 +1,33 @@
+{
+  "id": "ollivanders",
+  "category": "organization",
+  "appear_at": "hp1",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "オリバンダーの店",
+        "en": "Ollivanders"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ダイアゴン横丁の杖の店。ハリーはここで最初の杖と出会う。",
+        "en": "The Diagon Alley wand shop where Harry gets his first wand."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "garrick_ollivander",
+      "from": "hp1",
+      "to": "hp1",
+      "role": {
+        "ja": "杖職人",
+        "en": "Wandmaker"
+      }
+    }
+  ],
+  "relations": []
+}

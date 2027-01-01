@@ -1,0 +1,59 @@
+{
+  "id": "griphook",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "グリップフック",
+        "en": "Griphook"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "グリンゴッツのゴブリン。初めて銀行に来たハリーを金庫へ案内する。",
+        "en": "A Gringotts goblin who takes Harry to his vault on his first visit."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Griphook",
+            "en": "https://harrypotter.fandom.com/wiki/Griphook"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "マルフォイ邸に監禁され、ベラトリックスから金庫の中身を問い詰められる。",
+        "en": "Is held at Malfoy Manor and questioned by Bellatrix about the contents of her vault."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "剣を報酬に三人を金庫まで案内するが、剣を手にすると一行を置き去りにする。",
+        "en": "Guides the trio into the vault in exchange for the sword, then takes it and leaves them behind."
+      },
+      "status": "dead"
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    },
+    {
+      "type": "hostile",
+      "target": "bellatrix_lestrange",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    }
+  ]
+}

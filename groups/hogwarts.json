@@ -1,0 +1,23 @@
+{
+  "id": "hogwarts",
+  "category": "organization",
+  "appear_at": "hp1",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ホグワーツ魔法魔術学校",
+        "en": "Hogwarts School of Witchcraft and Wizardry"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ハリーが通う魔法学校。生徒は四つの寮に分かれて学ぶ。",
+        "en": "Harry's school of magic, where students are sorted into four houses."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [],
+  "relations": []
+}

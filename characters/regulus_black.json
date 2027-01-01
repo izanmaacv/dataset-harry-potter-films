@@ -1,0 +1,38 @@
+{
+  "id": "regulus_black",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "レギュラス・ブラック",
+        "en": "Regulus Black"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "シリウスの弟。ブラック家の屋敷で、偽のロケットを残した人物だと分かる。",
+        "en": "Sirius's brother, identified at the Black house as the person who left the decoy locket."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/regulus-black/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/regulus-black/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "sibling",
+      "target": "sirius_black",
+      "from": "hp7_1",
+      "kind": "blood"
+    }
+  ]
+}

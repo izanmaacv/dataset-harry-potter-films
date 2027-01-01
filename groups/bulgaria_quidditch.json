@@ -1,0 +1,33 @@
+{
+  "id": "bulgaria_quidditch",
+  "category": "other",
+  "appear_at": "hp4",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "ブルガリア代表クィディッチチーム",
+        "en": "Bulgarian National Quidditch Team"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ワールドカップ決勝でアイルランドと対戦する。クラムはブルガリアの選手。",
+        "en": "Bulgaria faces Ireland in the Quidditch World Cup final, with Krum on the team."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "viktor_krum",
+      "from": "hp4",
+      "to": "hp4",
+      "role": {
+        "ja": "選手",
+        "en": "Player"
+      }
+    }
+  ],
+  "relations": []
+}

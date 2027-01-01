@@ -1,0 +1,38 @@
+{
+  "id": "olympe_maxime",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "オリンペ・マクシーム",
+        "en": "Olympe Maxime"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ボーバトンの校長。対抗試合のため生徒たちを率いて来校する。",
+        "en": "Beauxbatons' headmistress, who leads its delegation to Hogwarts for the tournament."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/madame-maxime/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/madame-maxime/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "rubeus_hagrid",
+      "from": "hp4",
+      "to": "hp4"
+    }
+  ]
+}

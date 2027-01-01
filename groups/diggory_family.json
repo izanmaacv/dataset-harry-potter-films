@@ -1,0 +1,41 @@
+{
+  "id": "diggory_family",
+  "category": "other",
+  "appear_at": "hp4",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "ディゴリー家",
+        "en": "Diggory Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "対抗試合のホグワーツ代表セドリックと、父エイモスの家族。",
+        "en": "The family of Hogwarts champion Cedric Diggory and his father Amos."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "amos_diggory",
+      "from": "hp4",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      }
+    },
+    {
+      "id": "cedric_diggory",
+      "from": "hp4",
+      "role": {
+        "ja": "息子",
+        "en": "Son"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

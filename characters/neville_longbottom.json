@@ -41,5 +41,18 @@
       }
     }
   ],
-  "relations": []
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "frank_longbottom",
+      "from": "hp5",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "alice_longbottom",
+      "from": "hp5",
+      "kind": "biological"
+    }
+  ]
 }

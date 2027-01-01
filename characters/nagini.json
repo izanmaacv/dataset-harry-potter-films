@@ -1,0 +1,71 @@
+{
+  "id": "nagini",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "ナギニ",
+        "en": "Nagini"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ヴォルデモートに従う大蛇。リドルの屋敷に近づく者を知らせる。",
+        "en": "Voldemort's snake, who alerts him to an intruder in the Riddle house."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/nagini/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/nagini/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ゴドリックの谷でバチルダの姿を借り、ハリーを襲う。",
+        "en": "Disguises herself as Bathilda Bagshot and attacks Harry in Godric's Hollow."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "status": "dead",
+      "summary": {
+        "ja": "ヴォルデモートの分霊箱の一つ。ネビルに剣で倒される。",
+        "en": "One of Voldemort's Horcruxes, destroyed when Neville strikes her with the sword."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "lord_voldemort",
+      "from": "hp4",
+      "to": "hp7_2"
+    },
+    {
+      "type": "x_horcrux",
+      "target": "lord_voldemort",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    },
+    {
+      "type": "hostile",
+      "target": "neville_longbottom",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    },
+    {
+      "type": "hostile",
+      "target": "harry_potter",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    }
+  ]
+}

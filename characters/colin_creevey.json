@@ -1,0 +1,31 @@
+{
+  "id": "colin_creevey",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "コリン・クリービー",
+        "en": "Colin Creevey"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "写真好きのグリフィンドール新入生。ハリーに憧れ、校内で石化される。",
+        "en": "A camera-carrying Gryffindor first-year who admires Harry and is petrified at school."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/colin-creevey/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/colin-creevey/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

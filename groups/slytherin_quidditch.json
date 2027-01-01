@@ -1,0 +1,43 @@
+{
+  "id": "slytherin_quidditch",
+  "category": "organization",
+  "appear_at": "hp1",
+  "color": "#276250",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "スリザリンのクィディッチチーム",
+        "en": "Slytherin Quidditch Team"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "スリザリンの寮代表チーム。グリフィンドールと対戦する。",
+        "en": "Slytherin's house team, which plays against Gryffindor."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "marcus_flint",
+      "from": "hp1",
+      "to": "hp2",
+      "role": {
+        "ja": "主将",
+        "en": "Captain"
+      }
+    },
+    {
+      "id": "draco_malfoy",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "シーカー",
+        "en": "Seeker"
+      },
+      "primary": true
+    }
+  ],
+  "relations": []
+}

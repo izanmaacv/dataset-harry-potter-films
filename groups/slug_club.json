@@ -1,0 +1,74 @@
+{
+  "id": "slug_club",
+  "category": "organization",
+  "appear_at": "hp6",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp6",
+      "name": {
+        "ja": "スラグ・クラブ",
+        "en": "Slug Club"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "スラグホーンが目をかける生徒を食事会やパーティーに招く。",
+        "en": "Slughorn brings selected students together for meals and parties."
+      }
+    }
+  ],
+  "belongs_to": [
+    {
+      "id": "hogwarts",
+      "from": "hp6"
+    }
+  ],
+  "members": [
+    {
+      "id": "horace_slughorn",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "主催者",
+        "en": "Host"
+      }
+    },
+    {
+      "id": "harry_potter",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "招待客",
+        "en": "Guest"
+      }
+    },
+    {
+      "id": "hermione_granger",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "招待客",
+        "en": "Guest"
+      }
+    },
+    {
+      "id": "ginny_weasley",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "招待客",
+        "en": "Guest"
+      }
+    },
+    {
+      "id": "cormac_mclaggen",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "招待客",
+        "en": "Guest"
+      }
+    }
+  ],
+  "relations": []
+}

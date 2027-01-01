@@ -1,0 +1,44 @@
+{
+  "id": "ariana_dumbledore",
+  "appear_at": "hp7_2",
+  "states": [
+    {
+      "from": "hp7_2",
+      "name": {
+        "ja": "アリアナ・ダンブルドア",
+        "en": "Ariana Dumbledore"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "アルバスとアバーフォースの妹。若くして亡くなり、肖像画から生徒たちを助ける。",
+        "en": "Albus and Aberforth's sister, who died young and helps the students from her portrait."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/ariana-dumbledore/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/ariana-dumbledore/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "sibling",
+      "target": "albus_dumbledore",
+      "from": "hp7_2",
+      "kind": "blood"
+    },
+    {
+      "type": "sibling",
+      "target": "aberforth_dumbledore",
+      "from": "hp7_2",
+      "kind": "blood"
+    }
+  ]
+}

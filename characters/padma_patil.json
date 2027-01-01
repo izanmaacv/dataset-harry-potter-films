@@ -1,0 +1,38 @@
+{
+  "id": "padma_patil",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "パドマ・パチル",
+        "en": "Padma Patil"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "パーバティの双子の姉妹。クリスマス・ダンスパーティーでロンと組む。",
+        "en": "Parvati's twin sister and Ron's partner at the Yule Ball."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Padma_Patil",
+            "en": "https://harrypotter.fandom.com/wiki/Padma_Patil"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "sibling",
+      "target": "parvati_patil",
+      "from": "hp4",
+      "kind": "blood"
+    }
+  ]
+}

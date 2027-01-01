@@ -1,0 +1,31 @@
+{
+  "id": "amos_diggory",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "エイモス・ディゴリー",
+        "en": "Amos Diggory"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "セドリックの父。息子を応援するため対抗試合に立ち会う。",
+        "en": "Cedric's father, who comes to the tournament to support his son."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Amos_Diggory",
+            "en": "https://harrypotter.fandom.com/wiki/Amos_Diggory"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

@@ -25,7 +25,8 @@
       "role": {
         "ja": "息子",
         "en": "Son"
-      }
+      },
+      "primary": true
     },
     {
       "id": "james_potter",

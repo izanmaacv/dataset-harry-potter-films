@@ -100,6 +100,25 @@
       },
       "reveal_at": "hp6",
       "believed_until": "hp7_2"
+    },
+    {
+      "id": "igor_karkaroff",
+      "from": "hp4",
+      "to": "hp4",
+      "role": {
+        "ja": "元メンバー",
+        "en": "Former Death Eater"
+      }
+    },
+    {
+      "id": "fenrir_greyback",
+      "from": "hp6",
+      "to": "hp7_2",
+      "role": {
+        "ja": "協力者",
+        "en": "Collaborator"
+      },
+      "primary": true
     }
   ],
   "relations": [

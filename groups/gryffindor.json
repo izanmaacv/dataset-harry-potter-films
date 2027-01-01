@@ -90,6 +90,118 @@
         "ja": "寮監",
         "en": "Head of House"
       }
+    },
+    {
+      "id": "oliver_wood",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "seamus_finnigan",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "dean_thomas",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "lee_jordan",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "angelina_johnson",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "katie_bell",
+      "from": "hp1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "lavender_brown",
+      "from": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "colin_creevey",
+      "from": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "parvati_patil",
+      "from": "hp3",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "cormac_mclaggen",
+      "from": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "nearly_headless_nick",
+      "from": "hp1",
+      "role": {
+        "ja": "寮つきゴースト",
+        "en": "House ghost"
+      }
+    },
+    {
+      "id": "james_potter",
+      "from": "hp1",
+      "role": {
+        "ja": "卒業生",
+        "en": "Former student"
+      }
+    },
+    {
+      "id": "sirius_black",
+      "from": "hp5",
+      "role": {
+        "ja": "卒業生",
+        "en": "Former student"
+      }
+    },
+    {
+      "id": "padma_patil",
+      "from": "hp4",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
     }
   ],
   "relations": []

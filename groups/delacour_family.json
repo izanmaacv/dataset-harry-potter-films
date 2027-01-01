@@ -1,0 +1,40 @@
+{
+  "id": "delacour_family",
+  "category": "other",
+  "appear_at": "hp4",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "デラクール家",
+        "en": "Delacour Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "フラーとガブリエルの姉妹がいる家族。",
+        "en": "The family of sisters Fleur and Gabrielle Delacour."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "fleur_delacour",
+      "from": "hp4",
+      "role": {
+        "ja": "姉妹",
+        "en": "Sister"
+      }
+    },
+    {
+      "id": "gabrielle_delacour",
+      "from": "hp4",
+      "role": {
+        "ja": "姉妹",
+        "en": "Sister"
+      }
+    }
+  ],
+  "relations": []
+}

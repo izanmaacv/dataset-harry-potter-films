@@ -1,0 +1,38 @@
+{
+  "id": "argus_filch",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "アーガス・フィルチ",
+        "en": "Argus Filch"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ホグワーツの管理人。夜の校内を見回り、規則を破った生徒を捕まえる。",
+        "en": "Hogwarts' caretaker, who patrols the castle and catches students breaking the rules."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/argus-filch/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/argus-filch/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "dolores_umbridge",
+      "from": "hp5",
+      "to": "hp5"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "dursley_family",
+  "category": "other",
+  "appear_at": "hp1",
+  "color": "#5b6774",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ダーズリー家",
+        "en": "Dursley Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "プリベット通りに住む一家。幼いハリーを引き取る。",
+        "en": "The Privet Drive household that takes Harry in as a baby."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "vernon_dursley",
+      "from": "hp1",
+      "role": {
+        "ja": "父",
+        "en": "Father"
+      }
+    },
+    {
+      "id": "petunia_dursley",
+      "from": "hp1",
+      "role": {
+        "ja": "母",
+        "en": "Mother"
+      }
+    },
+    {
+      "id": "dudley_dursley",
+      "from": "hp1",
+      "role": {
+        "ja": "息子",
+        "en": "Son"
+      }
+    }
+  ],
+  "relations": []
+}

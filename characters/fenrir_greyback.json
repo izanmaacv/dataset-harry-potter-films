@@ -1,0 +1,38 @@
+{
+  "id": "fenrir_greyback",
+  "appear_at": "hp6",
+  "states": [
+    {
+      "from": "hp6",
+      "name": {
+        "ja": "フェンリール・グレイバック",
+        "en": "Fenrir Greyback"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "死喰い人と行動し、ホグワーツの天文台に押し入る狼人間。",
+        "en": "A werewolf who joins the Death Eaters' raid on Hogwarts and enters the Astronomy Tower."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Fenrir_Greyback",
+            "en": "https://harrypotter.fandom.com/wiki/Fenrir_Greyback"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "bellatrix_lestrange",
+      "from": "hp6",
+      "to": "hp7_2"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "rufus_scrimgeour",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "ルーファス・スクリムジョール",
+        "en": "Rufus Scrimgeour"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "魔法大臣。ダンブルドアの遺品を三人に手渡すが、魔法省が乗っ取られた際に殺される。",
+        "en": "The Minister for Magic who delivers Dumbledore's bequests to the trio and is killed when the Ministry falls."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Rufus_Scrimgeour",
+            "en": "https://harrypotter.fandom.com/wiki/Rufus_Scrimgeour"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "succeeds",
+      "target": "cornelius_fudge",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "aurors",
+  "category": "organization",
+  "appear_at": "hp4",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "闇祓い",
+        "en": "Aurors"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "闇の魔法使いを追う魔法省の職務。ムーディは元闇祓いとして知られる。",
+        "en": "Ministry specialists who pursue Dark wizards. Moody is known as a former Auror."
+      }
+    }
+  ],
+  "belongs_to": [
+    {
+      "id": "ministry_of_magic",
+      "from": "hp4"
+    }
+  ],
+  "members": [
+    {
+      "id": "alastor_moody",
+      "from": "hp4",
+      "role": {
+        "ja": "元闇祓い",
+        "en": "Former Auror"
+      },
+      "to": "hp4"
+    },
+    {
+      "id": "frank_longbottom",
+      "from": "hp4",
+      "to": "hp4",
+      "role": {
+        "ja": "闇祓い",
+        "en": "Auror"
+      }
+    },
+    {
+      "id": "kingsley_shacklebolt",
+      "from": "hp5",
+      "to": "hp7_1",
+      "role": {
+        "ja": "闇祓い",
+        "en": "Auror"
+      }
+    },
+    {
+      "id": "nymphadora_tonks",
+      "from": "hp5",
+      "to": "hp7_1",
+      "role": {
+        "ja": "闇祓い",
+        "en": "Auror"
+      }
+    }
+  ],
+  "relations": []
+}

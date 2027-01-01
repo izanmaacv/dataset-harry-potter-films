@@ -1,0 +1,116 @@
+{
+  "id": "gryffindor_quidditch",
+  "category": "organization",
+  "appear_at": "hp1",
+  "color": "#9a4048",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "グリフィンドールのクィディッチチーム",
+        "en": "Gryffindor Quidditch Team"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "グリフィンドールの寮代表チーム。ハリーをシーカーに迎える。",
+        "en": "Gryffindor's house team, which recruits Harry as its Seeker."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "oliver_wood",
+      "from": "hp1",
+      "to": "hp3",
+      "role": {
+        "ja": "主将",
+        "en": "Captain"
+      }
+    },
+    {
+      "id": "harry_potter",
+      "from": "hp1",
+      "to": "hp6",
+      "role": {
+        "ja": "シーカー",
+        "en": "Seeker"
+      },
+      "primary": true
+    },
+    {
+      "id": "fred_weasley",
+      "from": "hp1",
+      "to": "hp5",
+      "role": {
+        "ja": "ビーター",
+        "en": "Beater"
+      }
+    },
+    {
+      "id": "george_weasley",
+      "from": "hp1",
+      "to": "hp5",
+      "role": {
+        "ja": "ビーター",
+        "en": "Beater"
+      }
+    },
+    {
+      "id": "angelina_johnson",
+      "from": "hp1",
+      "to": "hp3",
+      "role": {
+        "ja": "チェイサー",
+        "en": "Chaser"
+      }
+    },
+    {
+      "id": "katie_bell",
+      "from": "hp1",
+      "to": "hp2",
+      "role": {
+        "ja": "チェイサー",
+        "en": "Chaser"
+      }
+    },
+    {
+      "id": "katie_bell",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "チェイサー",
+        "en": "Chaser"
+      }
+    },
+    {
+      "id": "ron_weasley",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "キーパー",
+        "en": "Keeper"
+      }
+    },
+    {
+      "id": "ginny_weasley",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "チェイサー",
+        "en": "Chaser"
+      },
+      "primary": true
+    },
+    {
+      "id": "james_potter",
+      "from": "hp1",
+      "to": "hp1",
+      "role": {
+        "ja": "元シーカー",
+        "en": "Former Seeker"
+      }
+    }
+  ],
+  "relations": []
+}

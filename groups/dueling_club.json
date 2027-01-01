@@ -1,0 +1,97 @@
+{
+  "id": "dueling_club",
+  "category": "organization",
+  "appear_at": "hp2",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "決闘クラブ",
+        "en": "Dueling Club"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ロックハートが開いたクラブ。生徒たちが呪文で身を守る練習をする。",
+        "en": "Lockhart starts this club to teach students to defend themselves with spells."
+      }
+    },
+    {
+      "from": "hp3",
+      "status": "dissolved"
+    }
+  ],
+  "belongs_to": [
+    {
+      "id": "hogwarts",
+      "from": "hp2"
+    }
+  ],
+  "members": [
+    {
+      "id": "gilderoy_lockhart",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "主催者",
+        "en": "Host"
+      },
+      "primary": true
+    },
+    {
+      "id": "severus_snape",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "指導役",
+        "en": "Instructor"
+      }
+    },
+    {
+      "id": "harry_potter",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "参加者",
+        "en": "Participant"
+      }
+    },
+    {
+      "id": "draco_malfoy",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "参加者",
+        "en": "Participant"
+      }
+    },
+    {
+      "id": "ron_weasley",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "参加者",
+        "en": "Participant"
+      }
+    },
+    {
+      "id": "hermione_granger",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "参加者",
+        "en": "Participant"
+      }
+    },
+    {
+      "id": "justin_finch_fletchley",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "参加者",
+        "en": "Participant"
+      }
+    }
+  ],
+  "relations": []
+}

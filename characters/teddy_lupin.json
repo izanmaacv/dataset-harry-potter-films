@@ -1,0 +1,32 @@
+{
+  "id": "teddy_lupin",
+  "appear_at": "hp7_2",
+  "states": [
+    {
+      "from": "hp7_2",
+      "name": {
+        "ja": "ルーピンとトンクスの息子",
+        "en": "Lupin and Tonks’s son"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ルーピンとトンクスの息子。二人が命をかけて守ったものを、いつか知るだろうと父は話す。",
+        "en": "Lupin and Tonks’s son. Lupin tells Harry that the boy will one day learn what his parents died for."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "remus_lupin",
+      "from": "hp7_2",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "nymphadora_tonks",
+      "from": "hp7_2",
+      "kind": "biological"
+    }
+  ]
+}

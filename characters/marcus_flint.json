@@ -1,0 +1,42 @@
+{
+  "id": "marcus_flint",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "マーカス・フリント",
+        "en": "Marcus Flint"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "スリザリンのクィディッチチームを率いる。",
+        "en": "Captains the Slytherin Quidditch team."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Marcus_Flint",
+            "en": "https://harrypotter.fandom.com/wiki/Marcus_Flint"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "oliver_wood",
+      "from": "hp1",
+      "to": "hp2",
+      "label": {
+        "ja": "クィディッチのライバル",
+        "en": "Quidditch rivalry"
+      }
+    }
+  ]
+}

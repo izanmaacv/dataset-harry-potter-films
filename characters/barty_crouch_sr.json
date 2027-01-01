@@ -1,0 +1,38 @@
+{
+  "id": "barty_crouch_sr",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "バーテミウス・クラウチ・シニア",
+        "en": "Barty Crouch Sr."
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "三大魔法学校対抗試合の運営に携わる魔法省職員。試合の途中で遺体が発見される。",
+        "en": "A Ministry official helping run the Triwizard Tournament. He is found dead before the final task."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Senior",
+            "en": "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Senior"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "albus_dumbledore",
+      "from": "hp4",
+      "to": "hp4"
+    }
+  ]
+}

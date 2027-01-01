@@ -133,6 +133,60 @@
         "ja": "メンバー",
         "en": "Member"
       }
+    },
+    {
+      "id": "seamus_finnigan",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "dean_thomas",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "lavender_brown",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "parvati_patil",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "padma_patil",
+      "from": "hp5",
+      "to": "hp5",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
+    },
+    {
+      "id": "seamus_finnigan",
+      "from": "hp7_2",
+      "to": "hp7_2",
+      "role": {
+        "ja": "メンバー",
+        "en": "Member"
+      }
     }
   ],
   "relations": []

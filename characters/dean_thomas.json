@@ -1,0 +1,38 @@
+{
+  "id": "dean_thomas",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ディーン・トーマス",
+        "en": "Dean Thomas"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ハリーやシェーマスと学ぶグリフィンドールの同級生。",
+        "en": "A Gryffindor in the same year as Harry and Seamus."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/dean-thomas/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/dean-thomas/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "lover",
+      "target": "ginny_weasley",
+      "from": "hp6",
+      "to": "hp6"
+    }
+  ]
+}

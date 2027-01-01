@@ -1,0 +1,58 @@
+{
+  "id": "garrick_ollivander",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ギャリック・オリバンダー",
+        "en": "Garrick Ollivander"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダイアゴン横丁の杖職人。ハリーの最初の杖を見立てる。",
+        "en": "A Diagon Alley wandmaker who fits Harry with his first wand."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/garrick-ollivander/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/garrick-ollivander/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "マルフォイ邸に監禁されるが、ドビーに救出される。",
+        "en": "Is imprisoned at Malfoy Manor until Dobby helps him escape."
+      }
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "杖の忠誠が変わることと、ニワトコの杖の伝承をハリーに説明する。",
+        "en": "Explains how a wand can change allegiance and tells Harry about the Elder Wand."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "lord_voldemort",
+      "from": "hp7_1",
+      "to": "hp7_2"
+    },
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
+}

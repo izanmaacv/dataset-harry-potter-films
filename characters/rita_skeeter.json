@@ -1,0 +1,45 @@
+{
+  "id": "rita_skeeter",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "リータ・スキーター",
+        "en": "Rita Skeeter"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "日刊予言者新聞の記者。対抗試合の選手を取材し、ハリーを題材に扇情的な記事を書く。",
+        "en": "A Daily Prophet reporter who interviews the champions and writes sensational stories about Harry."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/rita-skeeter/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/rita-skeeter/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_1",
+      "summary": {
+        "ja": "ダンブルドアの生涯を扱った本を出版し、彼とグリンデルバルドの交流を取り上げる。",
+        "en": "Publishes a book on Dumbledore that describes his connection to Grindelwald."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "harry_potter",
+      "from": "hp4",
+      "to": "hp4"
+    }
+  ]
+}

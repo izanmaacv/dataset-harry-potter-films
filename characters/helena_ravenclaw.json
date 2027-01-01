@@ -1,0 +1,49 @@
+{
+  "id": "helena_ravenclaw",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "灰色のレディ",
+        "en": "The Grey Lady"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "ホグワーツに姿を見せるゴーストの一人。",
+        "en": "One of the ghosts seen at Hogwarts."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "映画シリーズの配役一覧",
+            "en": "Film series cast list"
+          },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/List_of_Harry_Potter_(film_series)_cast_members",
+            "en": "https://en.wikipedia.org/wiki/List_of_Harry_Potter_(film_series)_cast_members"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "name": {
+        "ja": "ヘレナ・レイブンクロー",
+        "en": "Helena Ravenclaw"
+      },
+      "summary": {
+        "ja": "レイブンクローの娘だと明かし、母の髪飾りのありかをハリーに示唆する。",
+        "en": "Identified as Ravenclaw's daughter, she gives Harry a clue to the location of her mother's diadem."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
+}

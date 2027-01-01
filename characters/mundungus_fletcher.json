@@ -1,0 +1,38 @@
+{
+  "id": "mundungus_fletcher",
+  "appear_at": "hp7_1",
+  "states": [
+    {
+      "from": "hp7_1",
+      "name": {
+        "ja": "マンダンガス・フレッチャー",
+        "en": "Mundungus Fletcher"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ハリーの移送作戦に参加するが途中で逃げる。ブラック家から持ち出したロケットの行方を白状する。",
+        "en": "Joins Harry's escort but flees during the operation. He later admits what happened to the locket he took from the Black house."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/mundungus-fletcher/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/mundungus-fletcher/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "alastor_moody",
+      "from": "hp7_1",
+      "to": "hp7_1"
+    }
+  ]
+}

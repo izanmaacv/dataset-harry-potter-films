@@ -1,0 +1,33 @@
+{
+  "id": "daily_prophet",
+  "category": "organization",
+  "appear_at": "hp1",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "日刊予言者新聞",
+        "en": "Daily Prophet"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "魔法界の新聞。グリンゴッツの侵入事件を報じる。",
+        "en": "A wizarding newspaper that reports on the break-in at Gringotts."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "rita_skeeter",
+      "from": "hp4",
+      "to": "hp4",
+      "role": {
+        "ja": "記者",
+        "en": "Reporter"
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hogs_head",
+  "category": "organization",
+  "appear_at": "hp5",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ホッグズ・ヘッド",
+        "en": "Hog's Head"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグズミードのパブ。闇の魔術への対抗策を話し合うため、生徒たちが集まる。",
+        "en": "A Hogsmeade pub where students meet to discuss how to defend themselves against the Dark Arts."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "aberforth_dumbledore",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "店主",
+        "en": "Barman"
+      }
+    }
+  ],
+  "relations": []
+}

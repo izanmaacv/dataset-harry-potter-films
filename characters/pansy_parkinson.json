@@ -1,0 +1,44 @@
+{
+  "id": "pansy_parkinson",
+  "appear_at": "hp3",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "パンジー・パーキンソン",
+        "en": "Pansy Parkinson"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ドラコと親しいスリザリン生。",
+        "en": "A Slytherin student in Draco's circle."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Pansy_Parkinson",
+            "en": "https://harrypotter.fandom.com/wiki/Pansy_Parkinson"
+          }
+        }
+      ]
+    },
+    {
+      "from": "hp7_2",
+      "summary": {
+        "ja": "ヴォルデモートの要求に従ってハリーを引き渡そうとする。",
+        "en": "Calls for the school to hand Harry over to Voldemort."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "draco_malfoy",
+      "from": "hp3"
+    }
+  ]
+}

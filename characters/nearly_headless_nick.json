@@ -1,0 +1,31 @@
+{
+  "id": "nearly_headless_nick",
+  "appear_at": "hp1",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ほとんど首なしニック",
+        "en": "Nearly Headless Nick"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "グリフィンドールのゴースト。入学したばかりの生徒たちに声をかける。",
+        "en": "Gryffindor's resident ghost, who introduces himself to the new students."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/nearly-headless-nick/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/nearly-headless-nick/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

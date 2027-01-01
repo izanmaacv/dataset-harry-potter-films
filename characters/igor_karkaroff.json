@@ -1,0 +1,38 @@
+{
+  "id": "igor_karkaroff",
+  "appear_at": "hp4",
+  "states": [
+    {
+      "from": "hp4",
+      "name": {
+        "ja": "イゴール・カルカロフ",
+        "en": "Igor Karkaroff"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダームストラングの校長。かつて死喰い人として裁かれ、仲間の名を明かした。",
+        "en": "Durmstrang's headmaster and a former Death Eater who named other followers at his hearing."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/igor-karkaroff/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/igor-karkaroff/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "barty_crouch_jr",
+      "from": "hp4",
+      "to": "hp4"
+    }
+  ]
+}

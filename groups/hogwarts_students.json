@@ -1,0 +1,290 @@
+{
+  "id": "hogwarts_students",
+  "category": "other",
+  "appear_at": "hp1",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp1",
+      "name": {
+        "ja": "ホグワーツの生徒",
+        "en": "Hogwarts Students"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ホグワーツで魔法を学ぶ生徒たち。入学時に四つの寮に組み分けされる。",
+        "en": "Students learning magic at Hogwarts, sorted into four houses when they arrive."
+      }
+    }
+  ],
+  "belongs_to": [
+    {
+      "id": "hogwarts",
+      "from": "hp1"
+    }
+  ],
+  "members": [
+    {
+      "id": "harry_potter",
+      "from": "hp1",
+      "to": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "ron_weasley",
+      "from": "hp1",
+      "to": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "hermione_granger",
+      "from": "hp1",
+      "to": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "neville_longbottom",
+      "from": "hp1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "fred_weasley",
+      "from": "hp1",
+      "to": "hp5",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "george_weasley",
+      "from": "hp1",
+      "to": "hp5",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "ginny_weasley",
+      "from": "hp2",
+      "to": "hp7_1",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "percy_weasley",
+      "from": "hp1",
+      "to": "hp3",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "draco_malfoy",
+      "from": "hp1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "cedric_diggory",
+      "from": "hp4",
+      "to": "hp4",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "cho_chang",
+      "from": "hp4",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "luna_lovegood",
+      "from": "hp5",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "vincent_crabbe",
+      "from": "hp1",
+      "to": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "gregory_goyle",
+      "from": "hp1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "pansy_parkinson",
+      "from": "hp3",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "marcus_flint",
+      "from": "hp1",
+      "to": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "oliver_wood",
+      "from": "hp1",
+      "to": "hp3",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "seamus_finnigan",
+      "from": "hp1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "dean_thomas",
+      "from": "hp1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "lavender_brown",
+      "from": "hp2",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "parvati_patil",
+      "from": "hp3",
+      "to": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "padma_patil",
+      "from": "hp4",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "lee_jordan",
+      "from": "hp1",
+      "to": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "angelina_johnson",
+      "from": "hp1",
+      "to": "hp4",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "katie_bell",
+      "from": "hp1",
+      "to": "hp7_2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "cormac_mclaggen",
+      "from": "hp6",
+      "to": "hp6",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "susan_bones",
+      "from": "hp1",
+      "to": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "justin_finch_fletchley",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "colin_creevey",
+      "from": "hp2",
+      "to": "hp2",
+      "role": {
+        "ja": "生徒",
+        "en": "Student"
+      }
+    }
+  ],
+  "relations": []
+}

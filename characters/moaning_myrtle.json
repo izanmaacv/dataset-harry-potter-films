@@ -1,0 +1,44 @@
+{
+  "id": "moaning_myrtle",
+  "appear_at": "hp2",
+  "states": [
+    {
+      "from": "hp2",
+      "name": {
+        "ja": "嘆きのマートル",
+        "en": "Moaning Myrtle"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "女子トイレに住みつくゴースト。死の直前に何を見たかをハリーに話す。",
+        "en": "A ghost who haunts a girls' bathroom and tells Harry what she saw just before her death."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ワーナー・ブラザース公式サイト",
+            "en": "Warner Bros. Japan"
+          },
+          "url": {
+            "ja": "https://www.warnerbros.co.jp/harrypotter/character/moaning-myrtle/",
+            "en": "https://www.warnerbros.co.jp/harrypotter/character/moaning-myrtle/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp2",
+      "to": "hp2"
+    },
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp4",
+      "to": "hp4"
+    }
+  ]
+}

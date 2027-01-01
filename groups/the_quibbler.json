@@ -1,0 +1,45 @@
+{
+  "id": "the_quibbler",
+  "category": "organization",
+  "appear_at": "hp5",
+  "color": "#426d79",
+  "states": [
+    {
+      "from": "hp5",
+      "name": {
+        "ja": "ザ・クィブラー",
+        "en": "The Quibbler"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ルーナが列車で読んでいる雑誌。",
+        "en": "A magazine Luna reads on the train."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/The_Quibbler",
+            "en": "https://harrypotter.fandom.com/wiki/The_Quibbler"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "xenophilius_lovegood",
+      "from": "hp7_1",
+      "to": "hp7_1",
+      "role": {
+        "ja": "編集者",
+        "en": "Editor"
+      }
+    }
+  ],
+  "relations": []
+}

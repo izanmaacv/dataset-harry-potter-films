@@ -1,0 +1,42 @@
+{
+  "id": "parvati_patil",
+  "appear_at": "hp3",
+  "states": [
+    {
+      "from": "hp3",
+      "name": {
+        "ja": "パーバティ・パチル",
+        "en": "Parvati Patil"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "グリフィンドール生。トレローニーの占い学の授業を受ける。",
+        "en": "A Gryffindor in Professor Trelawney's Divination class."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ハリー・ポッター Wiki（英語）",
+            "en": "Harry Potter Wiki"
+          },
+          "url": {
+            "ja": "https://harrypotter.fandom.com/wiki/Parvati_Patil",
+            "en": "https://harrypotter.fandom.com/wiki/Parvati_Patil"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "harry_potter",
+      "from": "hp4",
+      "to": "hp4",
+      "label": {
+        "ja": "ダンスパーティーの相手",
+        "en": "Yule Ball partner"
+      }
+    }
+  ]
+}
