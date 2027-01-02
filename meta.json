@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "id": "harry-potter-films",
   "title": {
     "ja": "ハリー・ポッター（映画版）",
@@ -119,6 +119,12 @@
     "network": {
       "arrangement": "boxes",
       "direction_by": "house",
+      "direction_by_changes": [
+        {
+          "from": "hp5",
+          "direction_by": "faction"
+        }
+      ],
       "lineage": [
         "child_of"
       ],
@@ -127,7 +133,13 @@
       ]
     },
     "faction": {
-      "group_by": "house"
+      "group_by": "house",
+      "group_by_changes": [
+        {
+          "from": "hp5",
+          "group_by": "faction"
+        }
+      ]
     }
   }
 }
