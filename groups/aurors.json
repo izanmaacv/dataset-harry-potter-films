@@ -27,6 +27,7 @@
     {
       "id": "alastor_moody",
       "from": "hp4",
+      "to": "hp7_1",
       "role": {
         "ja": "元闇祓い",
         "en": "Former Auror"
@@ -35,6 +36,7 @@
     {
       "id": "frank_longbottom",
       "from": "hp4",
+      "to": "hp4",
       "role": {
         "ja": "かつて闇祓いを務めた",
         "en": "Served as an Auror"
