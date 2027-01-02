@@ -40,6 +40,10 @@
         "en": "Is killed during the operation to move Harry to safety."
       },
       "status": "dead"
+    },
+    {
+      "from": "hp7_2",
+      "importance": "minor"
     }
   ],
   "relations": []

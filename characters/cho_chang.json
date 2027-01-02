@@ -32,6 +32,10 @@
         "ja": "ハリーと親しくなり、ダンブルドア軍団に参加する。真実薬を飲まされて練習場所を明かす。",
         "en": "Grows close to Harry and joins Dumbledore's Army. Forced to take Veritaserum, she gives away its meeting place."
       }
+    },
+    {
+      "from": "hp6",
+      "importance": "minor"
     }
   ],
   "relations": []

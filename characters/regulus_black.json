@@ -25,6 +25,10 @@
           }
         }
       ]
+    },
+    {
+      "from": "hp7_2",
+      "importance": "minor"
     }
   ],
   "relations": [

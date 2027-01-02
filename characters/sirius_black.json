@@ -33,6 +33,10 @@
         "en": "Fights with the Order and is killed by Bellatrix at the Ministry."
       },
       "status": "dead"
+    },
+    {
+      "from": "hp6",
+      "importance": "minor"
     }
   ],
   "relations": [

@@ -32,6 +32,10 @@
         "ja": "ヴォルデモートの復活を否定していたが、魔法省で本人の姿を目撃する。",
         "en": "Denies Voldemort's return until he sees him in person at the Ministry."
       }
+    },
+    {
+      "from": "hp7_2",
+      "importance": "minor"
     }
   ],
   "relations": [
