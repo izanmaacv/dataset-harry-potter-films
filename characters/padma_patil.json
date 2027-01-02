@@ -1,6 +1,7 @@
 {
   "id": "padma_patil",
   "appear_at": "hp4",
+  "importance": "minor",
   "states": [
     {
       "from": "hp4",

@@ -1,6 +1,7 @@
 {
   "id": "angelina_johnson",
   "appear_at": "hp1",
+  "importance": "minor",
   "states": [
     {
       "from": "hp1",

@@ -1,6 +1,7 @@
 {
   "id": "gabrielle_delacour",
   "appear_at": "hp4",
+  "importance": "minor",
   "states": [
     {
       "from": "hp4",

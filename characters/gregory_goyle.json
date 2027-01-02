@@ -1,6 +1,7 @@
 {
   "id": "gregory_goyle",
   "appear_at": "hp1",
+  "importance": "minor",
   "states": [
     {
       "from": "hp1",

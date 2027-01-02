@@ -1,6 +1,7 @@
 {
   "id": "justin_finch_fletchley",
   "appear_at": "hp2",
+  "importance": "minor",
   "states": [
     {
       "from": "hp2",

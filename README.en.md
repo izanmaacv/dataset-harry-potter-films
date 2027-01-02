@@ -10,12 +10,14 @@ A relationship dataset for [relationship-visualizer](https://github.com/izanmaac
 2. Click the work title at the top left and choose “手元の dataset.json を開く” (Open local dataset.json).
 3. Select `dist/dataset.json` from this repository. The file never leaves your browser.
 
+This dataset opens with “Main characters only” by default; use the People selector to show minor characters (app 1.7.0+).
+
 ## Version
 
 | Item | Value |
 |---|---|
-| Data format | `1.2` |
-| Compatible app | `1.6.0` and later |
+| Data format | `1.3` |
+| Compatible app | `1.7.0` and later |
 | Check | `node tools/dataset.mjs version` |
 
 ## License

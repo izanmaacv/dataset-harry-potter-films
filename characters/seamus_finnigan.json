@@ -1,6 +1,7 @@
 {
   "id": "seamus_finnigan",
   "appear_at": "hp1",
+  "importance": "minor",
   "states": [
     {
       "from": "hp1",

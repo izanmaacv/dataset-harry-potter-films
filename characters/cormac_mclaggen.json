@@ -1,6 +1,7 @@
 {
   "id": "cormac_mclaggen",
   "appear_at": "hp6",
+  "importance": "minor",
   "states": [
     {
       "from": "hp6",
