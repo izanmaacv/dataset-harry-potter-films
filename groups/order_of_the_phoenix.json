@@ -53,7 +53,8 @@
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "molly_weasley",
@@ -71,7 +72,8 @@
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "nymphadora_tonks",
@@ -80,7 +82,8 @@
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "kingsley_shacklebolt",
@@ -89,7 +92,8 @@
       "role": {
         "ja": "メンバー",
         "en": "Member"
-      }
+      },
+      "primary": true
     },
     {
       "id": "bill_weasley",

@@ -80,6 +80,12 @@
       "target": "dumbledores_army",
       "from": "hp5",
       "to": "hp5"
+    },
+    {
+      "type": "subject_of",
+      "target": "ministry_of_magic",
+      "from": "hp5",
+      "to": "hp5"
     }
   ]
 }
