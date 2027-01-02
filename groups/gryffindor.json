@@ -204,5 +204,12 @@
       }
     }
   ],
-  "relations": []
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "slytherin",
+      "from": "hp1",
+      "to": "hp7_2"
+    }
+  ]
 }

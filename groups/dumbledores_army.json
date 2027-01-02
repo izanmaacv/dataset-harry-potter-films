@@ -149,5 +149,18 @@
       }
     }
   ],
-  "relations": []
+  "relations": [
+    {
+      "type": "ally",
+      "target": "order_of_the_phoenix",
+      "from": "hp5",
+      "to": "hp5"
+    },
+    {
+      "type": "ally",
+      "target": "order_of_the_phoenix",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
 }

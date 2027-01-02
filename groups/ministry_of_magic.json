@@ -1,6 +1,6 @@
 {
   "id": "ministry_of_magic",
-  "category": "organization",
+  "category": "faction",
   "appear_at": "hp2",
   "color": "#477188",
   "states": [
@@ -35,8 +35,7 @@
       "role": {
         "ja": "職員",
         "en": "Employee"
-      },
-      "primary": true
+      }
     },
     {
       "id": "percy_weasley",
@@ -61,8 +60,7 @@
       "role": {
         "ja": "闇祓い",
         "en": "Auror"
-      },
-      "primary": true
+      }
     },
     {
       "id": "nymphadora_tonks",
@@ -71,8 +69,7 @@
       "role": {
         "ja": "闇祓い",
         "en": "Auror"
-      },
-      "primary": true
+      }
     },
     {
       "id": "barty_crouch_sr",
@@ -116,6 +113,18 @@
       "target": "dumbledores_army",
       "from": "hp5",
       "to": "hp5"
+    },
+    {
+      "type": "hostile",
+      "target": "order_of_the_phoenix",
+      "from": "hp5",
+      "to": "hp5"
+    },
+    {
+      "type": "hostile",
+      "target": "death_eaters",
+      "from": "hp6",
+      "to": "hp6"
     },
     {
       "type": "subject_of",

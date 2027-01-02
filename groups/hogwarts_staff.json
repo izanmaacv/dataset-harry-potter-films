@@ -200,5 +200,12 @@
       }
     }
   ],
-  "relations": []
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "death_eaters",
+      "from": "hp7_2",
+      "to": "hp7_2"
+    }
+  ]
 }

@@ -129,6 +129,12 @@
     {
       "type": "hostile",
       "target": "dumbledores_army",
+      "from": "hp5",
+      "to": "hp5"
+    },
+    {
+      "type": "hostile",
+      "target": "dumbledores_army",
       "from": "hp7_2",
       "to": "hp7_2"
     }
