@@ -14,8 +14,8 @@ A relationship dataset for [relationship-visualizer](https://github.com/izanmaac
 
 | Item | Value |
 |---|---|
-| Data format | `1.1` |
-| Compatible app | `1.2.0` and later |
+| Data format | `1.2` |
+| Compatible app | `1.6.0` and later |
 | Check | `node tools/dataset.mjs version` |
 
 ## License
@@ -51,7 +51,7 @@ After editing the data, commit the regenerated `dist/dataset.json` alongside the
 
 - **Timeline:** Each point shows what is known after watching that film. Key relationships that start and end within one film appear at that film's point.
 - **Spoiler guard:** Appearances, identities, relationships, and memberships are shown no earlier than the film that reveals them. The final point includes the epilogue. Reading the raw JSON bypasses the spoiler guard.
-- **Layout:** The network diagram opens with boxes for the Hogwarts houses. Switch to generation rows to arrange people by parent-child relationships. The custom arrows point from godparent to godchild and from Horcrux creator to vessel.
+- **Layout:** The network and faction views group by Hogwarts houses through Film 4, then switch to factions from Film 5. Switch the network to generation rows to arrange people by parent-child relationships. The custom arrows point from godparent to godchild and from Horcrux creator to vessel.
 
 ## Sources
 
