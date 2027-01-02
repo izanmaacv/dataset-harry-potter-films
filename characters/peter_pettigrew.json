@@ -44,6 +44,10 @@
         "en": "Dobby stuns him at Malfoy Manor. The films do not show what happens to him afterward."
       },
       "status": "unknown"
+    },
+    {
+      "from": "hp7_2",
+      "importance": "minor"
     }
   ],
   "relations": [

@@ -33,6 +33,10 @@
         "en": "Rescues the prisoners at Malfoy Manor but is killed by Bellatrix's thrown knife."
       },
       "status": "dead"
+    },
+    {
+      "from": "hp7_2",
+      "importance": "minor"
     }
   ],
   "relations": [

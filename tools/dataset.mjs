@@ -1,4 +1,4 @@
-// relationship-visualizer v1.7.0（c7da221）の scripts/dataset.ts から生成。手で編集しない。relationship-visualizer（MIT License, Copyright (c) 2026 izanmaacv）とZod（MIT License, Copyright (c) 2025 Colin McDonnell）を含む。
+// relationship-visualizer v1.8.0（a106959）の scripts/dataset.ts から生成。手で編集しない。relationship-visualizer（MIT License, Copyright (c) 2026 izanmaacv）とZod（MIT License, Copyright (c) 2025 Colin McDonnell）を含む。
 var __defProp = Object.defineProperty;
 var __export = (target, all) => {
   for (var name in all)
@@ -279,6 +279,13 @@ function validateDataset({ meta: meta3, characters, groups }) {
   if (!supportsCharacterFilter && meta3.layout?.characters !== void 0) {
     error62("meta.layout.characters", 'layout.characters \u306F\u5F62\u5F0F 1.3 \u4EE5\u964D\u3067\u4F7F\u3048\u307E\u3059\u3002schema_version \u3092 "1.3" \u306B\u3057\u3066\u304F\u3060\u3055\u3044');
   }
+  const supportsStateImportance = schemaMajor > 1 || schemaMajor === 1 && schemaMinor >= 4;
+  if (!supportsStateImportance && characters.some((character) => character.states.some((state) => state.importance !== void 0))) {
+    error62(
+      "characters.states.importance",
+      'states \u306E importance \u306F\u5F62\u5F0F 1.4 \u4EE5\u964D\u3067\u4F7F\u3048\u307E\u3059\u3002schema_version \u3092 "1.4" \u306B\u3057\u3066\u304F\u3060\u3055\u3044'
+    );
+  }
   const scale = createTimeScale(meta3);
   const types = relationTypesFor(meta3);
   const ranks = new Set((meta3.ranks ?? []).map((r) => r.id));
@@ -522,8 +529,8 @@ function validateDataset({ meta: meta3, characters, groups }) {
 }
 
 // src/schema/version.ts
-var APP_VERSION = "1.7.0";
-var FORMAT_VERSION = "1.3";
+var APP_VERSION = "1.8.0";
+var FORMAT_VERSION = "1.4";
 function checkFormatVersion(v) {
   if (v === "0.1") return { ok: true, legacy: true };
   if (typeof v !== "string") return { ok: false, message: "\u5BFE\u5FDC\u3057\u3066\u3044\u306A\u3044\u5F62\u5F0F\u306E\u756A\u53F7\u3067\u3059" };
@@ -20285,6 +20292,7 @@ var characterStatus = external_exports.enum(["alive", "dead", "missing", "left",
 var characterState = external_exports.strictObject({
   from: time3.optional(),
   reveal_at: time3.optional(),
+  importance: external_exports.enum(["main", "minor"]).optional(),
   name: localized.optional(),
   aliases: localizedList.optional(),
   title: localized.optional(),
