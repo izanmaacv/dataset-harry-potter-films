@@ -1,6 +1,7 @@
 {
   "id": "argus_filch",
   "appear_at": "hp1",
+  "importance": "minor",
   "states": [
     {
       "from": "hp1",

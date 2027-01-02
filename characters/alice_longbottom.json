@@ -1,6 +1,7 @@
 {
   "id": "alice_longbottom",
   "appear_at": "hp5",
+  "importance": "minor",
   "states": [
     {
       "from": "hp5",

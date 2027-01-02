@@ -1,6 +1,7 @@
 {
   "id": "vincent_crabbe",
   "appear_at": "hp1",
+  "importance": "minor",
   "states": [
     {
       "from": "hp1",

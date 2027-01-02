@@ -1,6 +1,7 @@
 {
   "id": "nearly_headless_nick",
   "appear_at": "hp1",
+  "importance": "minor",
   "states": [
     {
       "from": "hp1",

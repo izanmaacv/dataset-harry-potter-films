@@ -1,6 +1,7 @@
 {
   "id": "bogrod",
   "appear_at": "hp7_2",
+  "importance": "minor",
   "states": [
     {
       "from": "hp7_2",

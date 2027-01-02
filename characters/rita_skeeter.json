@@ -1,6 +1,7 @@
 {
   "id": "rita_skeeter",
   "appear_at": "hp4",
+  "importance": "minor",
   "states": [
     {
       "from": "hp4",

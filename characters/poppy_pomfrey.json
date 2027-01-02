@@ -1,6 +1,7 @@
 {
   "id": "poppy_pomfrey",
   "appear_at": "hp2",
+  "importance": "minor",
   "states": [
     {
       "from": "hp2",

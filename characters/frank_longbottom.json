@@ -1,6 +1,7 @@
 {
   "id": "frank_longbottom",
   "appear_at": "hp4",
+  "importance": "minor",
   "states": [
     {
       "from": "hp4",

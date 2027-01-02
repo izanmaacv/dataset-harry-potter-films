@@ -1,6 +1,7 @@
 {
   "id": "parvati_patil",
   "appear_at": "hp3",
+  "importance": "minor",
   "states": [
     {
       "from": "hp3",
