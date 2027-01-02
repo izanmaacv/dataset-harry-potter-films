@@ -17,8 +17,8 @@ Some people become minor from a specified point (for example, after death or dep
 
 | Item | Value |
 |---|---|
-| Data format | `1.3` |
-| Compatible app | `1.7.0` and later |
+| Data format | `1.4` |
+| Compatible app | `1.8.0` and later |
 | Check | `node tools/dataset.mjs version` |
 
 ## License
